@@ -1,0 +1,125 @@
+import BarbaBrutal from '@/assets/BarbaBrutal.webp';
+import ClassScheduling from '@/assets/ClassScheduling.webp';
+import GamerExplorer from '@/assets/GamerExplorer.webp';
+import GamerStore from '@/assets/GamerStore.webp';
+import GithubAnalyzer from '@/assets/Github-Analyzer.webp';
+import PraiaCheia from '@/assets/PraiaCheia.webp';
+import Weather from '@/assets/Weather.webp';
+
+export const projectAssets = [
+  {
+    image: GithubAnalyzer,
+    technologies: [
+      { name: 'Next.js', icon: '/icons/nextjs.svg' },
+      { name: 'TypeScript', icon: '/icons/typescript.svg' },
+      { name: 'Tailwind CSS', icon: '/icons/tailwindcss.svg' },
+      { name: 'Shadcn/ui', icon: '/icons/shadcn.svg' },
+      { name: 'LangChain', icon: '/icons/langchain.png' },
+      { name: 'Gemini', icon: '/icons/gemini.svg' },
+      { name: 'Swagger', icon: '/icons/swagger.svg' },
+      { name: 'Jest', icon: '/icons/jest.svg' },
+      { name: 'Redis', icon: '/icons/redis.svg' },
+      { name: 'Vercel', icon: '/icons/vercel.webp' },
+      { name: 'Railway', icon: '/icons/railway.jpg' },
+    ],
+    github: 'https://github.com/vazvdr/Github-Analyzer',
+    documentation: 'https://analisadordegithub.vercel.app/swagger',
+    website: 'https://analisadorgithub.vercel.app/',
+  },
+  {
+    image: PraiaCheia,
+    technologies: [
+      { name: 'React', icon: '/icons/react.svg' },
+      { name: 'Firebase', icon: '/icons/firebase.svg' },
+      { name: 'Tailwind CSS', icon: '/icons/tailwindcss.svg' },
+      { name: 'React Native', icon: '/icons/reactnative.svg' },
+      { name: 'NestJS', icon: '/icons/nestjs.svg' },
+      { name: 'Jest', icon: '/icons/jest.svg' },
+      { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
+      { name: 'Redis', icon: '/icons/redis.svg' },
+      { name: 'RabbitMQ', icon: '/icons/rabbitmq.svg' },
+      { name: 'Docker', icon: '/icons/docker.svg' },
+      { name: 'Kubernetes', icon: '/icons/kubernetes.svg' },
+      { name: 'Grafana', icon: '/icons/grafana.svg' },
+      { name: 'Prometheus', icon: '/icons/prometheus.svg' },
+      { name: 'K6', icon: '/icons/k6.svg' },
+      { name: 'AWS', icon: '/icons/aws.svg' },
+    ],
+    github: '#',
+    documentation: '#',
+    website: 'https://praiacheia.com.br',
+  },
+  {
+    image: ClassScheduling,
+    technologies: [
+      { name: 'React', icon: '/icons/react.svg' },
+      { name: 'Tailwind', icon: '/icons/tailwindcss.svg' },
+      { name: 'Axios', icon: '/icons/axios.svg' },
+      { name: 'Cypress', icon: '/icons/cypress.svg' },
+      { name: 'Spring', icon: '/icons/spring.svg' },
+      { name: 'Swagger', icon: '/icons/swagger.svg' },
+      { name: 'Junit', icon: '/icons/junit.svg' },
+      { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
+      { name: 'Docker', icon: '/icons/docker.svg' },
+      { name: 'Kubernetes', icon: '/icons/kubernetes.svg' },
+      { name: 'Grafana', icon: '/icons/grafana.svg' },
+      { name: 'Prometheus', icon: '/icons/prometheus.svg' },
+      { name: 'Github Actions', icon: '/icons/githubactions.svg' },
+    ],
+    github: 'https://github.com/vazvdr/Class-Scheduling',
+    documentation: 'https://class-scheduling.up.railway.app/swagger-ui/index.html',
+    website: 'https://class-scheduling.vercel.app/',
+  },
+  {
+    image: GamerStore,
+    technologies: [
+      { name: 'Nextjs', icon: '/icons/nextjs.svg' },
+      { name: 'Tailwind', icon: '/icons/tailwindcss.svg' },
+      { name: 'Node', icon: '/icons/nodejs.svg' },
+      { name: 'Nestjs', icon: '/icons/nestjs.svg' },
+      { name: 'Redis', icon: '/icons/redis.svg' },
+      { name: 'Docker', icon: '/icons/docker.svg' },
+    ],
+    github: '#',
+    documentation: '#',
+    website: 'https://gamerstore-shop.vercel.app',
+  },
+  {
+    image: GamerExplorer,
+    technologies: [
+      { name: 'Angular', icon: '/icons/angular.svg' },
+      { name: 'Primeng', icon: '/icons/primeng.svg' },
+      { name: 'Tailwind CSS', icon: '/icons/tailwindcss.svg' },
+      { name: 'Vercel', icon: '/icons/vercel.webp' },
+    ],
+    github: '#',
+    documentation: '#',
+    website: 'https://gamer-explorer.vercel.app/',
+  },
+  {
+    image: BarbaBrutal,
+    technologies: [
+      { name: 'React', icon: '/icons/react.svg' },
+      { name: 'Nextjs', icon: '/icons/nextjs.svg' },
+      { name: 'Tailwind', icon: '/icons/tailwindcss.svg' },
+      { name: 'Typescript', icon: '/icons/typescript.svg' },
+      { name: 'Node', icon: '/icons/nodejs.svg' },
+      { name: 'NestJS', icon: '/icons/nestjs.svg' },
+      { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
+    ],
+    github: '#',
+    documentation: '#',
+    website: 'https://barbabrutal.vercel.app/',
+  },
+  {
+    image: Weather,
+    technologies: [
+      { name: 'HTML', icon: '/icons/html5.svg' },
+      { name: 'CSS', icon: '/icons/css3.svg' },
+      { name: 'Javascript', icon: '/icons/javascript.svg' },
+    ],
+    github: '#',
+    documentation: '#',
+    website: 'https://vazvdr.github.io/Weather-Project/',
+  },
+];

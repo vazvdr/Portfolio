@@ -1,26 +1,224 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --menu-background: #ffffff;
+  --menu-foreground: #000000;
+  --link-menu-hover: #3f3f46;
+  --border-color-button: #d4d4d8;
+  --hero-background: #ffffff;
+  --hero-text-gradient: linear-gradient(90deg, #a1a1aa, #3f3f46);
+  --hero-name-gradient: linear-gradient(90deg, #52525b, #27272a);
+  --description: #7f7f81;
+  --description-highlight: #3f3f46;
+  --content-background: #ffffff;
+  --border-certificate: #3f3f46;
+  --work-background: #a1a1aa;
+  --skill-card-hover: #3f3f46;
+  --skill-card-border: #e4e4e7;
+  --skill-card-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.84) 100%);
+  --skill-card-text: #ababaf;
+  --skill-card-text-hover: #ffffff;
+  --home-action-button-hover-background: #27272a;
+  --home-action-button-hover-foreground: #ffffff;
+  --button-top-border: #44444a;
+  --header-theme-sun: #eab308;
+  --header-theme-moon: #2563eb;
+  --project-card-text: #ffffff;
+  --project-card-text-hover: #ffffff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  --menu-background: #000000;
+  --menu-foreground: #ffffff;
+  --link-menu-hover: #a3e635;
+  --border-color-button: #616060;
+  --hero-background: #000000;
+  --hero-text-gradient: linear-gradient(90deg, #68686c, #84cc16);
+  --hero-name-gradient: linear-gradient(90deg, #87d14a, #84cc16);
+  --description: #868688;
+  --description-highlight: #a3e635;
+  --content-background: #000000;
+  --border-certificate: #a3e635;
+  --work-background: #a3e635;
+  --skill-card-hover: #a3e635;
+  --skill-card-border: #27272a;
+  --skill-card-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.84) 100%);
+  --skill-card-text: #ffffff;
+  --skill-card-text-hover: #a6ff00;
+  --home-action-button-hover-background: #a3e635;
+  --home-action-button-hover-foreground: #000000;
+  --button-top-border: #44444a;
+  --header-theme-sun: #eab308;
+  --header-theme-moon: #2563eb;
+  --project-card-text: #ffffff;
+  --project-card-text-hover: #ffffff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.menu-theme {
+  background-color: var(--menu-background);
+  color: var(--menu-foreground);
+}
+
+.links-menu:hover {
+  color: var(--link-menu-hover);
+}
+
+.hero-background {
+  background-color: var(--hero-background);
+}
+
+.hero-text-gradient,
+.typewriter-text-gradient {
+  background: var(--hero-text-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-name-gradient {
+  background: var(--hero-name-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-description,
+.about-description,
+.work-description {
+  color: var(--description);
+}
+
+.hero-description-highlight,
+.about-highlight,
+.work-description-highlights {
+  display: inline-block;
+  color: var(--description-highlight);
+  font-weight: 700;
+}
+
+.hero-description-highlight {
+  animation: experience-pulse 2s ease-in-out infinite;
+}
+
+.about-highlight,
+.work-description-highlights {
+  animation: none;
+}
+
+.home-action-button {
+  transition: background-color 300ms ease, color 300ms ease, transform 300ms ease;
+}
+
+.home-action-button:hover {
+  background-color: var(--home-action-button-hover-background);
+  color: var(--home-action-button-hover-foreground);
+}
+
+.header-button {
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--border-color-button);
+  color: var(--menu-foreground);
+  background-color: var(--menu-background);
+}
+
+.header-theme-sun {
+  color: var(--header-theme-sun);
+}
+
+.header-theme-moon {
+  color: var(--header-theme-moon);
+}
+
+.content-background {
+  background-color: var(--content-background);
+}
+
+.button-top {
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--button-top-border);
+  color: var(--menu-foreground);
+  background-color: var(--menu-background);
+}
+
+.work-hover-background {
+  background-color: var(--work-background);
+}
+
+.border-certificate {
+  border: var(--border-certificate);
+}
+
+.skills-card {
+  border: 2px solid var(--skill-card-border);
+  background-color: var(--menu-background);
+  color: var(--skill-card-text);
+  transition: color 300ms ease, transform 500ms ease;
+}
+
+.skills-card:hover {
+  color: var(--skill-card-text-hover);
+}
+
+.skills-card:hover img {
+  transform: scale(1.06);
+}
+
+.skills-card-hover {
+  background-color: var(--skill-card-hover);
+}
+
+.evervault-effect {
+  background: var(--evervault-effect);
+}
+
+.evervault-text {
+  color: var(--evervault-text);
+}
+
+.project-card-content {
+  color: var(--project-card-text);
+  transition: color 500ms ease;
+}
+
+.project-card:hover .project-card-content {
+  color: var(--project-card-text-hover);
+}
+
+@keyframes experience-pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --font-heading: var(--font-comic-neue);
+  --font-sans: var(--font-comic-neue);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  html {
+    font-family: var(--font-comic-neue);
+  }
 }

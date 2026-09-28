@@ -1,0 +1,444 @@
+{
+  "hero": {
+    "greeting": "Oi, eu sou o",
+    "name": "Vanderson,",
+    "description": "de experiência como desenvolvedor FullStack e Mobile, sou especialista em criar sistemas sob demanda com foco em performance e baixo custo de infraestrutura.",
+    "experiencePrefix": "Tenho",
+    "projects": "Projetos",
+    "resume": "Currículo"
+  },
+  "menu": {
+    "about": "Sobre",
+    "education": "Educação",
+    "work": "Trabalhos",
+    "skills": "Habilidades",
+    "projects": "Projetos",
+    "contact": "Contatos"
+  },
+  "social": {
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "instagram": "Instagram"
+  },
+  "about": {
+    "title": "Construo sistemas escalaveis e com baixo custo de infraestrutura.",
+    "paragraph1": {
+      "text1": "Me chamo Vanderson, sou",
+      "highlight1": "arquiteto de software",
+      "text2": "e possuo",
+      "highlight2": "4 anos de experiência",
+      "text3": "como desenvolvedor",
+      "highlight3": "Fullstack e Mobile",
+      "text4": ", atualmente sou o responsável pela criação e manutenção do sistema do aplicativo",
+      "highlight4": "Praia Cheia",
+      "text5": "."
+    },
+    "paragraph2": {
+      "text1": "Sou formado em",
+      "highlight1": "Analise e Desenvolvimento de Sistemas",
+      "text2": "e ao longo da minha jornada fui desenvolvedor frontend na startup",
+      "highlight2": "Fabrica de Sistemas",
+      "text3": ", fiz vários projetos como desenvolvedor autônomo para empresas em projetos de extensão da faculdade e atualmente crio",
+      "highlight3": "sistemas sob demanda",
+      "text4": "com minhas habilidades de arquitetura de software com",
+      "highlight4": "IA e cibersegurança",
+      "text5": "em aplicações web e mobile."
+    },
+    "paragraph3": {
+      "text1": "Minha experiência envolve tecnologias como",
+      "highlight1": "React, Next.js, React Native, Node.js e TypeScript, Java e Golang",
+      "text2": ", além de outras ferramentas de",
+      "highlight2": "DevOps, Observalidade, Inteligência artificial e Cibersegurança",
+      "text3": "."
+    }
+  },
+  "education": {
+    "label": "Educação",
+    "title": {
+      "line1": "CONHECIMENTO",
+      "line2": "É UM PROCESSO",
+      "highlight": "CONTÍNUO."
+    },
+    "certificates": [
+      {
+        "id": 1,
+        "year": 2026,
+        "title": "Next.js",
+        "institution": "Udemy",
+        "period": "2026",
+        "duration": "25.5 horas",
+        "description": [
+          "Server-Side Rendering",
+          "Criação de sites com Next.js",
+          "Incremental Static Generation",
+          "Next Auth"
+        ]
+      },
+      {
+        "id": 2,
+        "year": 2026,
+        "title": "Ethical Hacking",
+        "institution": "Udemy",
+        "period": "2026",
+        "duration": "24.5 horas",
+        "description": [
+          "Exploração de vulnerabilidades em websites",
+          "Exploração de servidores e clientes com Metasploit",
+          "Identificação de sistemas e vulnerabilidades",
+          "Netcat"
+        ]
+      },
+      {
+        "id": 3,
+        "year": 2026,
+        "title": "DevOps",
+        "institution": "Udemy",
+        "period": "2026",
+        "duration": "13.5 horas",
+        "description": [
+          "Monitoramento de métricas com Prometheus",
+          "Grafana e OpenSearch",
+          "Testes de carga e resiliência com K6",
+          "Kubernetes, Kind, Lens, Istio e Kiali"
+        ]
+      },
+      {
+        "id": 4,
+        "year": 2026,
+        "title": "NestJS",
+        "institution": "Udemy",
+        "period": "2026",
+        "duration": "13.5 horas",
+        "description": [
+          "Design Patterns e Dependency Injection",
+          "Módulos, Controllers e Services",
+          "SOLID, DTOs, Pipes e Jest",
+          "JWT, Uploads e Swagger"
+        ]
+      },
+      {
+        "id": 5,
+        "year": 2026,
+        "title": "Angular",
+        "institution": "Udemy",
+        "period": "2026",
+        "duration": "18 horas",
+        "description": [
+          "Standalone Components",
+          "Signals",
+          "Smart e Dumb Components",
+          "Prevenção de Memory Leaks e Lazy Loading"
+        ]
+      },
+      {
+        "id": 6,
+        "year": 2025,
+        "title": "Análise e Desenvolvimento de Sistemas",
+        "institution": "Estácio",
+        "period": "Mar 2023 - Dez 2025",
+        "duration": "",
+        "description": [
+          "Fundamentos de programação",
+          "Desenvolvimento de aplicações web e mobile",
+          "Banco de dados e modelagem",
+          "Arquitetura de software e DevOps"
+        ]
+      },
+      {
+        "id": 7,
+        "year": 2025,
+        "title": "GitLab - CI/CD",
+        "institution": "Udemy",
+        "period": "2025",
+        "duration": "4.5 horas",
+        "description": [
+          "Criar um pipeline do desenvolvimento a produção",
+          "Criar Jobs e Stages",
+          "Realizar o teste de aplicações em um pipeline",
+          "Realizar um deploy de uma aplicação em um cluster Kubernetes"
+        ]
+      },
+      {
+        "id": 8,
+        "year": 2025,
+        "title": "Spring Microsservices",
+        "institution": "Udemy",
+        "period": "2025",
+        "duration": "43 horas",
+        "description": [
+          "Spring Boot Actuator para monitorar os serviços",
+          "Feign para comunicação entre os microsserviços",
+          "Spring Cloud LoadBalancer para balanceamento de carga",
+          "Resilience4J para implementar circuit breaker",
+          "Kubernetes para orquestração dos serviços"
+        ]
+      },
+      {
+        "id": 9,
+        "year": 2025,
+        "title": "React",
+        "institution": "Udemy",
+        "period": "2025",
+        "duration": "24 horas",
+        "description": [
+          "Criação de aplicações frontend",
+          "Envio de requisições com axios",
+          "Aplicações usando Firebase",
+          "Criação de contextos globais com Context API e Redux"
+        ]
+      },
+      {
+        "id": 10,
+        "year": 2025,
+        "title": "Docker",
+        "institution": "Udemy",
+        "period": "2025",
+        "duration": "5.5 horas",
+        "description": [
+          "Criação de imagens e containers",
+          "Configuração do arquivo Dockerfile",
+          "Manipulação de dois ou mais containers"
+        ]
+      },
+      {
+        "id": 11,
+        "year": 2025,
+        "title": "Inglês avançado",
+        "institution": "Fluencypass",
+        "period": "2025",
+        "duration": "42 horas",
+        "description": [
+          "Conversação avançada e fluência",
+          "Compreensão de textos técnicos e acadêmicos",
+          "Documentos e e-mails formais"
+        ]
+      },
+      {
+        "id": 12,
+        "year": 2024,
+        "title": "Tailwind CSS",
+        "institution": "Udemy",
+        "period": "2024",
+        "duration": "11.5 horas",
+        "description": [
+          "Desenvolvimento Mobile First",
+          "Grid e Flexbox",
+          "Boas práticas",
+          "Clean Code"
+        ]
+      },
+      {
+        "id": 13,
+        "year": 2024,
+        "title": "Git e GitHub",
+        "institution": "Udemy",
+        "period": "2024",
+        "duration": "8.5 horas",
+        "description": [
+          "Git aplicado à prática de desenvolvimento",
+          "Versionamento de código",
+          "GitHub",
+          "Gists"
+        ]
+      },
+      {
+        "id": 14,
+        "year": 2023,
+        "title": "Linux",
+        "institution": "Udemy",
+        "period": "2023",
+        "duration": "7.5 horas",
+        "description": [
+          "Instalação do Linux do zero",
+          "Comandos de terminal",
+          "Configuração de rede"
+        ]
+      }
+    ]
+  },
+  "works": {
+    "label": "Trabalhos",
+    "title": {
+      "line1": "EXPERIÊNCIAS",
+      "line2": "PROFISSIONAIS."
+    },
+    "viewExperience": "Ver experiência",
+    "experiences": [
+      {
+        "number": "03",
+        "company": "PRAIA CHEIA",
+        "role": "Co-fundador · Desenvolvedor Mobile",
+        "period": "NOV 2025 — PRESENTE",
+        "description": [
+          {
+            "text": "Sou o responsável pelo "
+          },
+          {
+            "highlight": "desenvolvimento, manutenção e decisões técnicas"
+          },
+          {
+            "text": " do aplicativo Praia Cheia, transformando a ideia descrita pelo dono do aplicativo em um app real funcionando com "
+          },
+          {
+            "highlight": "o menor custo possível de infraestrutura e recursos computacionais"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      {
+        "number": "02",
+        "company": "AUTÔNOMO",
+        "role": "Fullstack Developer",
+        "period": "AGO 2023 — PRESENTE",
+        "description": [
+          {
+            "text": "Desenvolvimento e correção de bugs em aplicações com frontend "
+          },
+          {
+            "highlight": "React, JavaScript, Next.js, Angular e React Native"
+          },
+          {
+            "text": " para Mobile, criação e manutenção de APIs com "
+          },
+          {
+            "highlight": "Java e Spring, Node.js e NestJS"
+          },
+          {
+            "text": " utilizando diferentes arquiteturas e Design Patterns, desenvolvimento de testes unitários e de integração, criação de pipelines CI/CD e deploy em ambientes cloud e serverless como Vercel. Também desenvolvi "
+          },
+          {
+            "highlight": "diversos projetos de extensão durante a graduação"
+          },
+          {
+            "text": " em Análise e Desenvolvimento de Sistemas para diferentes empresas, além da criação de "
+          },
+          {
+            "highlight": "sistemas sob demanda para clientes pessoais"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      {
+        "number": "01",
+        "company": "FÁBRICA DE SISTEMAS",
+        "role": "Frontend Developer",
+        "period": "NOV 2024 — FEV 2025",
+        "description": [
+          {
+            "text": "Desenvolvimento de "
+          },
+          {
+            "highlight": "Landing Pages com React ou JavaScript puro"
+          },
+          {
+            "text": ", criação de APIs para envio de e-mails e mensagens no WhatsApp, resolução de conflitos de merge no GitHub, deploy de sistemas, "
+          },
+          {
+            "highlight": "otimização nos mecanismos de busca do Google"
+          },
+          {
+            "text": " e trabalho em equipe com metodologia ágil."
+          }
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "label": "HABILIDADES",
+    "title": {
+      "line1": "O QUE EU",
+      "line2": "CONSTRUO."
+    },
+    "items": [
+      {
+        "title": "Landing Pages",
+        "description": "Criação de landing pages modernas e responsivas, com formulários e experiências pensadas para fortalecer a presença digital e gerar novas oportunidades para o negócio."
+      },
+      {
+        "title": "APIs",
+        "description": "Integração com APIs externas e desenvolvimento de APIs orientadas às regras de negócio, permitindo conectar diferentes serviços e sistemas de forma eficiente."
+      },
+      {
+        "title": "Lojas Virtuais",
+        "description": "Desenvolvimento de sistemas completos, do frontend ao backend, com ou sem banco de dados, incluindo arquiteturas de microsserviços, testes automatizados, criptografia e práticas modernas de segurança."
+      },
+      {
+        "title": "Sistemas com IA",
+        "description": "Criação e integração de sistemas com IA utilizando RAG, MCP, LLMs, busca vetorial e semântica e embeddings, com foco em arquitetura, observabilidade, segurança, eficiência e redução de custos de infraestrutura."
+      },
+      {
+        "title": "Apps Android e iOS",
+        "description": "Desenvolvimento de aplicativos modernos para Android e iOS, com interfaces fluidas, recursos nativos e foco em desempenho e experiência do usuário."
+      },
+      {
+        "title": "Testes Automatizados",
+        "description": "Desenvolvimento de testes unitários e de integração para validar funcionalidades, reduzir regressões e aumentar a confiabilidade das aplicações."
+      },
+      {
+        "title": "Deploy e Publicação",
+        "description": "Deploy de aplicações frontend e backend, com ou sem banco de dados, além da preparação e publicação de aplicativos nas lojas Android e iOS."
+      }
+    ]
+  },
+  "projects": {
+    "label": "PROJETOS",
+    "title": {
+      "line1": "PROJETOS",
+      "line2": "QUE EU CONSTRUÍ."
+    },
+    "technologies": "Tecnologias",
+    "actions": {
+      "github": "GitHub",
+      "documentation": "Documentação",
+      "website": "Ver projeto ↗"
+    },
+    "items": [
+      {
+        "number": "01",
+        "title": "GITHUB ANALYZER",
+        "type": "AI / WEB APPLICATION",
+        "description": "Esse projeto permite o usuário colocar o link de um repositorio do github e a IA com RAG, LLM e Embeddings integrada ao projeto permite o usuário fazer perguntas sobre arquitetura e funcionalidades do código do repositório."
+      },
+      {
+        "number": "02",
+        "title": "PRAIA CHEIA",
+        "type": "MOBILE APPLICATION",
+        "description": "Sou o desenvolvedor responsável em transformar a ideia do dono do app em um aplicativo real que mostra a lotação das praias, clima, melhor rota e permite o usuário interagir com o aplicativo criando alertas sobre as praias que o app cobre."
+      },
+      {
+        "number": "03",
+        "title": "Class Scheduling",
+        "type": "FULLSTACK APPLICATION",
+        "description": "Criado do absoluto zero, esse site permite que o usuário logado possa fazer e gerenciar seus agendamentos, esse sistema possui API Rest, documentaçao com Swagger, banco de dados, criptografia, testes unitários e de integração e envio de emails."
+      },
+      {
+        "number": "04",
+        "title": "GAMERSTORE",
+        "type": "FULLSTACK / MICROSERVICES",
+        "description": "Esse site é como um e-commerce real, com arquitetura de microsserviços orientada a eventos, integração com a Stripe para pagamentos, carrinho de compras, cadastro de usuários, endereços, cartões, listagem de pedidos e produtos e IA para sugestão de produtos."
+      },
+      {
+        "number": "05",
+        "title": "Gamer Explorer",
+        "type": "WEB APPLICATION",
+        "description": "Sistema feito em Angular que consome a RAWG API para exibir e buscar jogos e permite o usuário salvar seus jogos favoritos e ver o trailer no Youtube."
+      },
+      {
+        "number": "06",
+        "title": "Barbabrutal",
+        "type": "WEB APPLICATION",
+        "description": "Sistema de agendamento de barbearia que permite ao usuário fazer e gerenciar seus agendamentos após efetuar login, esse sistema possui API REST, banco de dados e criptografia."
+      },
+      {
+        "number": "07",
+        "title": "Weather Project",
+        "type": "WEB APPLICATION",
+        "description": "Este projeto consome a API Open Weather para exibir a condição climática atual. O site muda de tema automaticamente para Snow Mode, Cloud Mode ou Summer Mode com base na temperatura da cidade pesquisada."
+      }
+    ]
+  }
+}
