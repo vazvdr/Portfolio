@@ -1,5 +1,3 @@
-import { icons } from '@/constants/icons';
-
 export const worksStacks = [
   [
     { name: 'React', icon: '/icons/react.svg' },
