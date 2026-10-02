@@ -1,24 +1,26 @@
 'use client';
 
 import Image from 'next/image';
-import { Menu as MenuIcon, Moon, Sun, X } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { useEffect, useState } from 'react';
 
 import punkImage from '@/assets/punk.webp';
 import type { getDictionary, Locale } from '@/lib/i18n';
-import { DropdownLanguage } from './DropdownLanguage';
-import { Menu } from './Menu';
+import { DropdownLanguage } from '../DropdownLanguage';
+import { Menu } from '../menu/Menu';
 
 type Dictionary = ReturnType<typeof getDictionary>;
 
-interface HeaderProps {
+interface HeaderDesktopProps {
   language: Locale;
   dictionary: Dictionary;
 }
 
-export function Header({ language, dictionary }: HeaderProps) {
-  const [menuOpen, setMenuOpen] = useState(false);
+export function HeaderDesktop({
+  language,
+  dictionary,
+}: HeaderDesktopProps) {
   const [mounted, setMounted] = useState(false);
   const { theme, setTheme } = useTheme();
 
@@ -31,11 +33,11 @@ export function Header({ language, dictionary }: HeaderProps) {
   };
 
   return (
-    <header className="fixed top-0 left-0 z-50 w-full">
-      <div className="relative flex h-20 w-full items-center justify-between px-6 md:px-10 lg:px-14">
+    <header className="fixed left-0 top-0 z-50 hidden w-full md:block">
+      <div className="flex h-20 w-full items-center justify-between px-10 lg:px-14">
         <a
           href="/"
-          className="relative z-10 transition-opacity hover:opacity-60"
+          className="transition-opacity hover:opacity-60"
           aria-label="Home"
         >
           <Image
@@ -48,27 +50,22 @@ export function Header({ language, dictionary }: HeaderProps) {
           />
         </a>
 
-        <div className="relative z-10 flex items-center gap-2 md:gap-3">
-          <DropdownLanguage value={language} />
+        <div className="flex items-center gap-3 lg:gap-4">
+          <div className="header-glass rounded-full">
+            <DropdownLanguage value={language} />
+          </div>
 
-          <button
-            type="button"
-            onClick={() => setMenuOpen((open) => !open)}
-            className="header-button flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition-all"
-            aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
-            aria-expanded={menuOpen}
-          >
-            {menuOpen ? (
-              <X size={19} strokeWidth={1.5} />
-            ) : (
-              <MenuIcon size={19} strokeWidth={1.5} />
-            )}
-          </button>
+          <div className="header-glass rounded-full px-4 py-2">
+            <Menu
+              variant="desktop"
+              dictionary={dictionary}
+            />
+          </div>
 
           <button
             type="button"
             onClick={toggleTheme}
-            className="header-button group flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition-all"
+            className="header-button header-glass group flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition-all"
             aria-label="Alternar tema"
           >
             {!mounted ? (
@@ -88,14 +85,9 @@ export function Header({ language, dictionary }: HeaderProps) {
             )}
           </button>
         </div>
-        <Menu
-          open={menuOpen}
-          onClose={() => setMenuOpen(false)}
-          dictionary={dictionary}
-        />
       </div>
     </header>
   );
 }
 
-export default Header;
+export default HeaderDesktop;

@@ -2,7 +2,7 @@ import { cookies } from 'next/headers';
 
 import HeroContent from '@/components/home/HeroContent';
 import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/Header';
+import Header from '@/components/shared/header/HeaderWrapper';
 import HyperdriveHero from '@/components/ui/hiperdrive-hero';
 import { calculateExperience } from '@/lib/experience';
 import { getDictionary, type Locale } from '@/lib/i18n';

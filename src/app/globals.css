@@ -7,7 +7,8 @@
 :root {
   --menu-background: #ffffff;
   --menu-foreground: #000000;
-  --link-menu-hover: #3f3f46;
+  --link-menu-hover: #b8b8bc;
+  --border-links-menu: #3f3f46;
   --border-color-button: #d4d4d8;
   --hero-background: #ffffff;
   --hero-text-gradient: linear-gradient(90deg, #a1a1aa, #3f3f46);
@@ -29,12 +30,14 @@
   --header-theme-moon: #2563eb;
   --project-card-text: #ffffff;
   --project-card-text-hover: #ffffff;
+  --contact-card-border: #44444a;
 }
 
 .dark {
   --menu-background: #000000;
   --menu-foreground: #ffffff;
   --link-menu-hover: #a3e635;
+  --border-links-menu: #888686;
   --border-color-button: #616060;
   --hero-background: #000000;
   --hero-text-gradient: linear-gradient(90deg, #68686c, #84cc16);
@@ -56,6 +59,7 @@
   --header-theme-moon: #2563eb;
   --project-card-text: #ffffff;
   --project-card-text-hover: #ffffff;
+  --contact-card-border: #a3e635;
 }
 
 .menu-theme {
@@ -136,6 +140,13 @@
   color: var(--header-theme-moon);
 }
 
+.header-glass {
+  background-color: color-mix(in srgb, var(--menu-background) 72%, transparent);
+  border: 1.5px solid var(--border-links-menu);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
 .content-background {
   background-color: var(--content-background);
 }
@@ -190,6 +201,10 @@
 
 .project-card:hover .project-card-content {
   color: var(--project-card-text-hover);
+}
+
+.contact-card {
+  border: 2px solid var(--contact-card-border);
 }
 
 @keyframes experience-pulse {

@@ -10,7 +10,7 @@
   "menu": {
     "about": "About",
     "education": "Education",
-    "work": "Work",
+    "work": "Jobs",
     "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact"
@@ -257,7 +257,7 @@
     ]
   },
   "works": {
-    "label": "Work",
+    "label": "Jobs",
     "title": {
       "line1": "PROFESSIONAL",
       "line2": "EXPERIENCES."
@@ -480,6 +480,36 @@
         "title": "Weather Project",
         "type": "WEB APPLICATION",
         "description": "This project consumes the Open Weather API to display current weather conditions. The site automatically changes to Snow Mode, Cloud Mode, or Summer Mode based on the searched city's temperature."
+      }
+    ]
+  },
+  "contacts": {
+    "label": "Contact",
+    "title": {
+      "line1": "Let's",
+      "line2": "talk?"
+    },
+    "description": "I'm available for new projects, opportunities, and great conversations.",
+    "items": [
+      {
+        "name": "LinkedIn",
+        "description": "Connect with me professionally.",
+        "type": "linkedin"
+      },
+      {
+        "name": "GitHub",
+        "description": "Check out my projects and code.",
+        "type": "github"
+      },
+      {
+        "name": "Instagram",
+        "description": "Follow my work.",
+        "type": "instagram"
+      },
+      {
+        "name": "WhatsApp",
+        "description": "Talk to me directly.",
+        "type": "whatsapp"
       }
     ]
   }

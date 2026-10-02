@@ -2,7 +2,7 @@ import { cookies } from 'next/headers';
 
 import ButtonTop from '@/components/shared/ButtonTop';
 import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/Header';
+import Header from '@/components/shared/header/HeaderWrapper';
 import HyperdriveHero from '@/components/ui/hiperdrive-hero';
 import AboutContent from '@/components/about/AboutContent';
 import AboutImage from '@/components/about/AboutImage';

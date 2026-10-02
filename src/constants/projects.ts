@@ -24,7 +24,7 @@ export const projectAssets = [
     ],
     github: 'https://github.com/vazvdr/Github-Analyzer',
     documentation: 'https://analisadordegithub.vercel.app/swagger',
-    website: 'https://analisadorgithub.vercel.app/',
+    website: 'https://analisadordegithub.vercel.app/',
   },
   {
     image: PraiaCheia,

@@ -4,7 +4,7 @@ import SkillsContent from '@/components/skills/SkillsContent';
 import SkillsHeader from '@/components/skills/SkillsHeader';
 import ButtonTop from '@/components/shared/ButtonTop';
 import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/Header';
+import Header from '@/components/shared/header/HeaderWrapper';
 import HyperdriveHero from '@/components/ui/hiperdrive-hero';
 import { skillImages } from '@/constants/skills';
 import { getDictionary, type Locale } from '@/lib/i18n';

@@ -4,7 +4,7 @@ import ProjectsGrid from '@/components/projects/ProjectsGrid';
 import ProjectsHeader from '@/components/projects/ProjectsHeader';
 import ButtonTop from '@/components/shared/ButtonTop';
 import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/Header';
+import Header from '@/components/shared/header/HeaderWrapper';
 import HyperdriveHero from '@/components/ui/hiperdrive-hero';
 import { projectAssets } from '@/constants/projects';
 import { getDictionary, type Locale } from '@/lib/i18n';

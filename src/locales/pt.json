@@ -46,7 +46,7 @@
     },
     "paragraph3": {
       "text1": "Minha experiência envolve tecnologias como",
-      "highlight1": "React, Next.js, React Native, Node.js e TypeScript, Java e Golang",
+      "highlight1": "React, Next.js, React Native, Node.js e TypeScript, e Java com Spring",
       "text2": ", além de outras ferramentas de",
       "highlight2": "DevOps, Observalidade, Inteligência artificial e Cibersegurança",
       "text3": "."
@@ -438,6 +438,36 @@
         "title": "Weather Project",
         "type": "WEB APPLICATION",
         "description": "Este projeto consome a API Open Weather para exibir a condição climática atual. O site muda de tema automaticamente para Snow Mode, Cloud Mode ou Summer Mode com base na temperatura da cidade pesquisada."
+      }
+    ]
+  },
+  "contacts": {
+    "label": "Contato",
+    "title": {
+      "line1": "Vamos",
+      "line2": "conversar?"
+    },
+    "description": "Estou disponível para novos projetos, oportunidades e boas conversas.",
+    "items": [
+      {
+        "name": "LinkedIn",
+        "description": "Conecte-se comigo profissionalmente.",
+        "type": "linkedin"
+      },
+      {
+        "name": "GitHub",
+        "description": "Confira meus projetos e código.",
+        "type": "github"
+      },
+      {
+        "name": "Instagram",
+        "description": "Acompanhe meu trabalho.",
+        "type": "instagram"
+      },
+      {
+        "name": "WhatsApp",
+        "description": "Fale comigo diretamente.",
+        "type": "whatsapp"
       }
     ]
   }

@@ -1,6 +1,6 @@
 import EducationTimeline from '@/components/education/EducationTimeline';
 import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/Header';
+import Header from '@/components/shared/header/HeaderWrapper';
 import ButtonTop from '@/components/shared/ButtonTop';
 import { cookies } from 'next/headers';
 import { getDictionary, type Locale } from '@/lib/i18n';
