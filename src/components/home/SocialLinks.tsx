@@ -1,33 +1,31 @@
-interface SocialLinksProps {
-  dictionary: any;
-}
+import { FaGithub, FaInstagram, FaLinkedin } from 'react-icons/fa';
 
-export default function SocialLinks({ dictionary }: SocialLinksProps) {
+export default function SocialLinks() {
   return (
-    <div className="mt-8 flex items-center gap-5 uppercase tracking-[0.15em]">
-      <a
-        href="https://www.linkedin.com/in/vanderson-de-azevedo/"
+    <div className="mt-8 flex items-center gap-5">
+      <a href="https://www.linkedin.com/in/vanderson-de-azevedo/"
         target="_blank"
         rel="noopener noreferrer"
-        className="transition-all hover:scale-105 hover:opacity-60"
-      >
-        {dictionary.social.linkedin}
+        aria-label="LinkedIn"
+        title="LinkedIn"
+        className="transition-all hover:scale-110">
+        <FaLinkedin size={36} aria-hidden="true" className="hover:text-blue-500" />
       </a>
-      <a
-        href="https://github.com/vazvdr"
+      <a href="https://github.com/vazvdr"
         target="_blank"
         rel="noopener noreferrer"
-        className="transition-all hover:scale-105 hover:opacity-60"
-      >
-        {dictionary.social.github}
+        aria-label="GitHub"
+        title="GitHub"
+        className="transition-all hover:scale-110">
+        <FaGithub size={36} aria-hidden="true" className="hover:text-zinc-600" />
       </a>
-      <a
-        href="https://www.instagram.com/vanderson.tech"
+      <a href="https://www.instagram.com/vanderson.tech"
         target="_blank"
         rel="noopener noreferrer"
-        className="transition-all hover:scale-105 hover:opacity-60"
-      >
-        {dictionary.social.instagram}
+        aria-label="Instagram"
+        title="Instagram"
+        className="transition-all hover:scale-110">
+        <FaInstagram size={36} aria-hidden="true" className="hover:text-red-400" />
       </a>
     </div>
   );

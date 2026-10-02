@@ -35,7 +35,7 @@ export default function HeroContent({
       </p>
 
       <HeroActions dictionary={dictionary} />
-      <SocialLinks dictionary={dictionary} />
+      <SocialLinks />
     </div>
   );
 }
