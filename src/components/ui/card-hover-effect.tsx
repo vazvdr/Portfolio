@@ -39,7 +39,6 @@ export const HoverEffect = ({ items, className = '' }: HoverEffectProps) => {
               />
             )}
           </AnimatePresence>
-
           <div className="skills-card relative z-10 flex min-h-80 flex-col overflow-hidden rounded-2xl">
             <Image
               src={item.image}
@@ -48,16 +47,12 @@ export const HoverEffect = ({ items, className = '' }: HoverEffectProps) => {
               sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 384px"
               className="object-cover transition-transform duration-500"
             />
-
             <div className="absolute inset-0 z-[1] bg-black/70" />
-
             <div className="relative z-10 p-6 md:p-7">
               <span className="mb-8 block font-semibold">
                 {String(index + 1).padStart(2, '0')}
               </span>
-
               <h3 className="text-2xl font-semibold">{item.title}</h3>
-
               <p className="mt-5 font-semibold">{item.description}</p>
             </div>
           </div>
