@@ -1,5 +1,4 @@
 'use client';
-
 import Image from 'next/image';
 import { Menu as MenuIcon, Moon, Sun, X } from 'lucide-react';
 import { useTheme } from 'next-themes';
@@ -9,6 +8,7 @@ import punkImage from '@/assets/punk.webp';
 import type { getDictionary, Locale } from '@/lib/i18n';
 import { DropdownLanguage } from '../DropdownLanguage';
 import { Menu } from '../menu/Menu';
+import MusicPlayer from './MusicPlayer';
 
 type Dictionary = ReturnType<typeof getDictionary>;
 
@@ -17,10 +17,7 @@ interface HeaderMobileProps {
   dictionary: Dictionary;
 }
 
-export function HeaderMobile({
-  language,
-  dictionary,
-}: HeaderMobileProps) {
+export function HeaderMobile({ language, dictionary }: HeaderMobileProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const { theme, setTheme } = useTheme();
@@ -61,11 +58,7 @@ export function HeaderMobile({
             aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
             aria-expanded={menuOpen}
           >
-            {menuOpen ? (
-              <X size={19} strokeWidth={1.5} />
-            ) : (
-              <MenuIcon size={19} strokeWidth={1.5} />
-            )}
+            {menuOpen ? <X size={19} strokeWidth={1.5} /> : <MenuIcon size={19} strokeWidth={1.5} />}
           </button>
 
           <button
@@ -77,17 +70,9 @@ export function HeaderMobile({
             {!mounted ? (
               <span className="h-[17px] w-[17px]" />
             ) : theme === 'dark' ? (
-              <Sun
-                size={17}
-                strokeWidth={1.5}
-                className="header-theme-sun transition-transform duration-300 group-hover:rotate-45"
-              />
+              <Sun size={17} strokeWidth={1.5} className="header-theme-sun transition-transform duration-300 group-hover:rotate-45" />
             ) : (
-              <Moon
-                size={17}
-                strokeWidth={1.5}
-                className="header-theme-moon transition-transform duration-300 group-hover:-rotate-12"
-              />
+              <Moon size={17} strokeWidth={1.5} className="header-theme-moon transition-transform duration-300 group-hover:-rotate-12" />
             )}
           </button>
         </div>
@@ -98,6 +83,9 @@ export function HeaderMobile({
           onClose={() => setMenuOpen(false)}
           dictionary={dictionary}
         />
+      </div>
+      <div className="-mt-3 flex justify-end px-2">
+        <MusicPlayer />
       </div>
     </header>
   );

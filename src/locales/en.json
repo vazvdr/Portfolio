@@ -512,5 +512,10 @@
         "type": "whatsapp"
       }
     ]
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "Oops! The page you're looking for doesn't exist, has been removed, or its address has changed.",
+    "backHome": "Back to home"
   }
 }

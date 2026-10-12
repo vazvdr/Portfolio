@@ -11,8 +11,7 @@ import { getDictionary, type Locale } from '@/lib/i18n';
 
 export default async function AboutPage() {
   const cookieStore = await cookies();
-  const locale: Locale =
-    cookieStore.get('locale')?.value === 'EN' ? 'EN' : 'PT';
+  const locale: Locale = cookieStore.get('locale')?.value === 'EN' ? 'EN' : 'PT';
   const dictionary = getDictionary(locale);
   const experience = calculateExperience(locale);
 

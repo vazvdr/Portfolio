@@ -470,5 +470,10 @@
         "type": "whatsapp"
       }
     ]
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "Ops! A página que você está procurando não existe, foi removida ou teve seu endereço alterado.",
+    "backHome": "Voltar para o início"
   }
 }
