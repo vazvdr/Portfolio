@@ -1,6 +1,6 @@
 import { HoverEffect } from '@/components/ui/card-hover-effect';
 
-interface Skill {
+export interface Skill {
   title: string;
   description: string;
   image: import('next/image').StaticImageData;

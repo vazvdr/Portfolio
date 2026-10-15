@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
 import { Comic_Neue } from 'next/font/google';
-
-import InitialLoading from '@/components/shared/InitialLoading';
 import { ThemeProvider } from '@/components/theme/ThemeProvider';
 import './globals.css';
 
@@ -29,7 +27,6 @@ export default function RootLayout({
     >
       <body className="min-w-screen">
         <ThemeProvider>
-          <InitialLoading />
           {children}
         </ThemeProvider>
       </body>

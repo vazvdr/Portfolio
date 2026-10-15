@@ -6,6 +6,7 @@ import { useState } from 'react';
 import { getPreviews, type PreviewItem } from '@/constants/previews';
 import type { getDictionary } from '@/lib/i18n';
 import Preview from './../Previews';
+import Link from 'next/link';
 
 type Dictionary = ReturnType<typeof getDictionary>;
 
@@ -36,14 +37,14 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
               onMouseEnter={() => setActivePreview(item)}
               onMouseLeave={() => setActivePreview(null)}
             >
-              <a
+              <Link
                 href={item.href}
                 className={`links-menu text-lg font-semibold transition-colors ${
                   isActive ? 'text-zinc-400 dark:text-lime-400' : ''
                 }`}
               >
                 {item.label}
-              </a>
+              </Link>
 
               {index < menuItems.length - 1 && (
                 <span className="text-zinc-500 dark:text-zinc-200" aria-hidden="true">

@@ -21,12 +21,12 @@ export default async function AboutPage() {
       <ButtonTop />
       <div className="relative z-10">
         <Header language={locale} dictionary={dictionary} />
-        <section className="flex min-h-screen min-w-full flex-col pt-10 md:flex-row md:pt-0">
-          <div className="flex w-full flex-1 items-center justify-center px-6 py-16 md:px-12 lg:px-20">
-            <AboutContent dictionary={dictionary} experience={experience} />
-          </div>
-          <AboutImage />
-        </section>
+          <section className="flex min-h-screen min-w-full flex-col pt-10 md:flex-row md:pt-0">
+            <div className="flex w-full flex-1 items-center justify-center px-6 py-16 md:px-12 lg:px-20">
+              <AboutContent dictionary={dictionary} experience={experience} />
+            </div>
+            <AboutImage />
+          </section>
         <Footer language={locale} dictionary={dictionary} />
       </div>
     </main>
