@@ -12,8 +12,9 @@ import LinuxImage from '@/assets/Linux.webp';
 import NestjsImage from '@/assets/Nestjs.webp';
 import NextjsImage from '@/assets/Nextjs.webp';
 import ProficientEnglishImage from '@/assets/Proficient-English.webp';
+import Spring from '@/assets/Spring2025.webp';
 import ReactImage from '@/assets/React.webp';
-import SpringImage from '@/assets/SpringMicrosservices2025.webp';
+import SpringMicrosservice from '@/assets/SpringMicrosservices2025.webp';
 import TailwindImage from '@/assets/TailwindCSS.webp';
 
 import en from '@/locales/en.json';
@@ -41,8 +42,9 @@ const images: StaticImageData[] = [
   AngularImage,
   EstacioImage,
   GitLabImage,
-  SpringImage,
+  SpringMicrosservice,
   ReactImage,
+  Spring,
   DockerImage,
   ProficientEnglishImage,
   TailwindImage,

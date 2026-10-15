@@ -2,7 +2,7 @@ import { skillImages } from '@/constants/skills';
 
 describe('skillImages', () => {
 it('deve conter sete imagens de habilidades', () => {
-expect(skillImages).toHaveLength(7);
+expect(skillImages).toHaveLength(8);
 });
 
 it('todas as imagens devem estar definidas', () => {

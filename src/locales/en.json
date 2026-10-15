@@ -190,6 +190,20 @@
       {
         "id": 10,
         "year": 2025,
+        "title": "Spring Framework",
+        "institution": "Udemy",
+        "period": "2025",
+        "duration": "54 hours",
+        "description": [
+          "Creation of RESTful APIs following best practices and clean code",
+          "Development of unit and integration tests using JUnit, Mockito, REST Assured, and TestContainers",
+          "Containerizing the API with Docker and Docker Compose",
+          "Continuous Deployment on AWS using GitHub Actions, Docker, Amazon ECR, and Amazon ECS"
+        ]
+      },
+      {
+        "id": 11,
+        "year": 2025,
         "title": "Docker",
         "institution": "Udemy",
         "period": "2025",
@@ -201,7 +215,7 @@
         ]
       },
       {
-        "id": 11,
+        "id": 12,
         "year": 2025,
         "title": "Advanced English",
         "institution": "Fluencypass",
@@ -214,7 +228,7 @@
         ]
       },
       {
-        "id": 12,
+        "id": 13,
         "year": 2024,
         "title": "Tailwind CSS",
         "institution": "Udemy",
@@ -228,7 +242,7 @@
         ]
       },
       {
-        "id": 13,
+        "id": 14,
         "year": 2024,
         "title": "Git and GitHub",
         "institution": "Udemy",
@@ -242,7 +256,7 @@
         ]
       },
       {
-        "id": 14,
+        "id": 15,
         "year": 2023,
         "title": "Linux",
         "institution": "Udemy",
@@ -405,7 +419,7 @@
         "description": "Integration with external APIs and development of business-oriented APIs, allowing different services and systems to communicate efficiently."
       },
       {
-        "title": "Online stores",
+        "title": "Fullstack Systems",
         "description": "Development of complete systems, from frontend to backend, with or without databases, including microservices architectures, automated testing, encryption, and modern security practices."
       },
       {
@@ -423,6 +437,10 @@
       {
         "title": "Deployment and Publishing",
         "description": "Deployment of frontend and backend applications, with or without databases, as well as preparation and publication of applications on Android and iOS stores."
+      },
+      {
+        "title": "Web Security and Performance",
+        "description": "I analyze the performance and security of web and mobile applications to fix bottlenecks that compromise code efficiency. I also detect vulnerabilities that could threaten availability, user data, and application performance."
       }
     ]
   },

@@ -190,6 +190,20 @@
       {
         "id": 10,
         "year": 2025,
+        "title": "Spring Framework",
+        "institution": "Udemy",
+        "period": "2025",
+        "duration": "54 horas",
+        "description": [
+          "Criação de API's Restful com boas práticas e clean code ",
+          "Criação de teste unitários e de integração com Junit, Mockito, REST Assured e TestContainers",
+          "Contêinerizar a API com Docker e Docker Compose",
+          "Continuous Deployment na AWS com GitHub Actions, Docker, Amazon ECR e Amazon ECS"
+        ]
+      },
+      {
+        "id": 11,
+        "year": 2025,
         "title": "Docker",
         "institution": "Udemy",
         "period": "2025",
@@ -201,7 +215,7 @@
         ]
       },
       {
-        "id": 11,
+        "id": 12,
         "year": 2025,
         "title": "Inglês avançado",
         "institution": "Fluencypass",
@@ -214,7 +228,7 @@
         ]
       },
       {
-        "id": 12,
+        "id": 13,
         "year": 2024,
         "title": "Tailwind CSS",
         "institution": "Udemy",
@@ -228,7 +242,7 @@
         ]
       },
       {
-        "id": 13,
+        "id": 14,
         "year": 2024,
         "title": "Git e GitHub",
         "institution": "Udemy",
@@ -242,7 +256,7 @@
         ]
       },
       {
-        "id": 14,
+        "id": 15,
         "year": 2023,
         "title": "Linux",
         "institution": "Udemy",
@@ -363,7 +377,7 @@
         "description": "Integração com APIs externas e desenvolvimento de APIs orientadas às regras de negócio, permitindo conectar diferentes serviços e sistemas de forma eficiente."
       },
       {
-        "title": "Lojas Virtuais",
+        "title": "Sistemas completos",
         "description": "Desenvolvimento de sistemas completos, do frontend ao backend, com ou sem banco de dados, incluindo arquiteturas de microsserviços, testes automatizados, criptografia e práticas modernas de segurança."
       },
       {
@@ -381,6 +395,10 @@
       {
         "title": "Deploy e Publicação",
         "description": "Deploy de aplicações frontend e backend, com ou sem banco de dados, além da preparação e publicação de aplicativos nas lojas Android e iOS."
+      },
+      {
+        "title": "Performance e Segurança ",
+        "description": "Analiso a performance e a segurança de aplicações web e mobile para corrigir gargalos que comprometem a eficiência do código. Também detecto vulnerabilidades que podem ameaçar a disponibilidade, os dados dos usuários e o funcionamento da aplicação."
       }
     ]
   },
