@@ -2,8 +2,6 @@
 import { cookies } from 'next/headers';
 import Link from 'next/link';
 
-import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/header/HeaderWrapper';
 import { getDictionary, type Locale } from '@/lib/i18n';
 
 export default async function NotFound() {
@@ -14,7 +12,6 @@ export default async function NotFound() {
   return (
     <main className="relative min-h-screen w-screen overflow-hidden">
       <div className="relative z-10">
-        <Header language={locale} dictionary={dictionary} />
         <section className="flex min-h-screen min-w-full flex-col items-center justify-center px-6 pb-24 pt-32 text-center">
           <span className="select-none text-8xl font-black tracking-tighter text-zinc-300 dark:text-zinc-800 sm:text-9xl">
             404
@@ -32,7 +29,6 @@ export default async function NotFound() {
             {dictionary.notFound.backHome}
           </Link>
         </section>
-        <Footer language={locale} dictionary={dictionary} />
       </div>
     </main>
   );

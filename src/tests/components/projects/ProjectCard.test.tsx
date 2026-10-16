@@ -89,12 +89,18 @@ describe('ProjectCard', () => {
     expect(screen.getByText('TypeScript')).toBeInTheDocument();
   });
 
-  it('renders technology icons with their corresponding alt text', () => {
-    render(<ProjectCard project={project} dictionary={dictionary} />);
+  it('renders technology icons as decorative images', () => {
+    const { container } = render(
+      <ProjectCard project={project} dictionary={dictionary} />,
+    );
 
-    expect(screen.getByRole('img', { name: 'React' })).toBeInTheDocument();
-    expect(screen.getByRole('img', { name: 'Node.js' })).toBeInTheDocument();
-    expect(screen.getByRole('img', { name: 'TypeScript' })).toBeInTheDocument();
+    for (const technology of project.technologies) {
+      const icon = container.querySelector(`img[src="${technology.icon}"]`);
+
+      expect(icon).toBeInTheDocument();
+      expect(icon).toHaveAttribute('alt', '');
+      expect(icon).toHaveAttribute('aria-hidden', 'true');
+    }
   });
 
   it('renders the EvervaultCard', () => {

@@ -9,6 +9,7 @@ import type { getDictionary, Locale } from '@/lib/i18n';
 import { DropdownLanguage } from '../DropdownLanguage';
 import { Menu } from '../menu/Menu';
 import MusicPlayer from './MusicPlayer';
+import Link from 'next/link';
 
 type Dictionary = ReturnType<typeof getDictionary>;
 
@@ -33,7 +34,7 @@ export function HeaderMobile({ language, dictionary }: HeaderMobileProps) {
   return (
     <header className="fixed left-0 top-0 z-50 w-full md:hidden">
       <div className="relative flex h-20 w-full items-center justify-between px-6">
-        <a
+        <Link
           href="/"
           className="relative z-50 transition-opacity hover:opacity-60"
           aria-label="Home"
@@ -46,7 +47,7 @@ export function HeaderMobile({ language, dictionary }: HeaderMobileProps) {
             className="h-14 w-14 rounded-full object-cover"
             priority
           />
-        </a>
+        </Link>
 
         <div className="relative z-50 flex items-center gap-2">
           <DropdownLanguage value={language} />
@@ -83,9 +84,6 @@ export function HeaderMobile({ language, dictionary }: HeaderMobileProps) {
           onClose={() => setMenuOpen(false)}
           dictionary={dictionary}
         />
-      </div>
-      <div className="-mt-3 flex justify-end px-2">
-        <MusicPlayer />
       </div>
     </header>
   );

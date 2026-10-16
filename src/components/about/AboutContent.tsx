@@ -9,11 +9,11 @@ export default function AboutContent({
 }: AboutContentProps) {
   return (
     <div className="content-background w-full max-w-3xl">
-      <span className="mb-6 block font-medium uppercase tracking-[0.2em]">
+      <span className="mb-6 mt-10 block font-medium uppercase tracking-[0.2em]">
         01 — {dictionary.menu.about}
       </span>
 
-      <h1 className="mb-8 text-4xl font-semibold tracking-[-0.05em] md:text-6xl lg:text-6xl">
+      <h1 className="mb-8 mt-10 text-4xl font-semibold tracking-[-0.05em] md:text-6xl lg:text-6xl">
         {dictionary.about.title}
       </h1>
 

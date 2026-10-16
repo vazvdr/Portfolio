@@ -39,10 +39,10 @@ export function DropdownLanguage({ value = 'PT' }: DropdownLanguageProps) {
       </button>
 
       <div
-        className={`absolute left-1/2 top-full z-50 mt-2 flex min-w-full -translate-x-1/2 flex-col gap-1 transition-all duration-300 ${
+        className={`absolute right-full top-0 z-50 mr-2 flex w-max flex-row gap-1 transition-all duration-300 md:left-1/2 md:right-auto md:top-full md:mt-2 md:mr-0 md:min-w-full md:-translate-x-1/2 md:flex-col ${
           open
-            ? 'visible translate-y-0 opacity-100'
-            : 'invisible -translate-y-2 opacity-0'
+            ? 'visible translate-x-0 opacity-100 md:translate-y-0'
+            : 'invisible translate-x-2 opacity-0 md:-translate-y-2'
         }`}
       >
         {languages.map((language) => (
@@ -50,13 +50,10 @@ export function DropdownLanguage({ value = 'PT' }: DropdownLanguageProps) {
             key={language.value}
             type="button"
             onClick={() => handleSelect(language.value)}
-            className="header-button flex h-10 w-full cursor-pointer items-center justify-between gap-3 rounded-full px-3 font-medium tracking-wide transition-all"
+            className="header-button flex h-10 w-auto cursor-pointer items-center justify-center gap-1.5 rounded-full px-3 font-medium tracking-wide transition-all md:w-full md:justify-between md:gap-3"
           >
             <span>{language.value}</span>
-
-            {value === language.value && (
-              <Check size={13} strokeWidth={2} />
-            )}
+            {value === language.value && <Check size={13} strokeWidth={2} />}
           </button>
         ))}
       </div>

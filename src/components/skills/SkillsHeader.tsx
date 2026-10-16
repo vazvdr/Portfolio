@@ -6,7 +6,7 @@ export default function SkillsHeader({
   dictionary,
 }: SkillsHeaderProps) {
   return (
-    <div className="mb-2">
+    <div className="mb-2 mt-15 md:mt-4">
       <span className="mb-6 block font-medium uppercase tracking-[0.2em] opacity-50">
         04 — {dictionary.skills.label}
       </span>

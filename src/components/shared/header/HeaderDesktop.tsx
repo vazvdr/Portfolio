@@ -9,7 +9,7 @@ import punkImage from '@/assets/punk.webp';
 import type { getDictionary, Locale } from '@/lib/i18n';
 import { DropdownLanguage } from '../DropdownLanguage';
 import { Menu } from '../menu/Menu';
-import MusicPlayer from './MusicPlayer';
+import Link from 'next/link';
 
 type Dictionary = ReturnType<typeof getDictionary>;
 
@@ -33,7 +33,7 @@ export function HeaderDesktop({ language, dictionary }: HeaderDesktopProps) {
   return (
     <header className="fixed left-0 top-4 z-50 hidden w-full md:block">
       <div className="flex h-20 w-full items-center justify-between px-3 lg:px-6">
-        <a href="/" className="transition-opacity hover:opacity-60" aria-label="Home">
+        <Link href="/" className="transition-opacity hover:opacity-60" aria-label="Home">
           <Image
             src={punkImage}
             alt="Vanderson"
@@ -42,7 +42,7 @@ export function HeaderDesktop({ language, dictionary }: HeaderDesktopProps) {
             className="h-16 w-16 rounded-full object-cover"
             priority
           />
-        </a>
+        </Link>
 
         <div className="flex flex-col items-end gap-2">
           <div className="flex items-center gap-3 lg:gap-4">
@@ -77,7 +77,6 @@ export function HeaderDesktop({ language, dictionary }: HeaderDesktopProps) {
               )}
             </button>
           </div>
-          <MusicPlayer />
         </div>
       </div>
     </header>

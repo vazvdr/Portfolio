@@ -1,8 +1,6 @@
 import { cookies } from 'next/headers';
 
 import ButtonTop from '@/components/shared/ButtonTop';
-import Footer from '@/components/shared/Footer';
-import Header from '@/components/shared/header/HeaderWrapper';
 import HyperdriveHero from '@/components/ui/hiperdrive-hero';
 import WorksHeader from '@/components/works/WorksHeader';
 import WorksList from '@/components/works/WorksList';
@@ -18,14 +16,12 @@ export default async function WorksPage() {
       <HyperdriveHero />
       <ButtonTop />
       <div className="relative z-10">
-        <Header language={locale} dictionary={dictionary} />
         <section className="px-6 pb-24 pt-32 md:px-10 lg:px-14">
           <div className="mx-auto w-full max-w-7xl">
             <WorksHeader dictionary={dictionary} />
             <WorksList dictionary={dictionary} />
           </div>
         </section>
-        <Footer language={locale} dictionary={dictionary} />
       </div>
     </main>
   );

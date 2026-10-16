@@ -3,8 +3,6 @@
 
 import Link from 'next/link';
 
-import Header from '@/components/shared/header/HeaderWrapper';
-import Footer from '@/components/shared/Footer';
 import type { getDictionary, Locale } from '@/lib/i18n';
 
 type Dictionary = ReturnType<typeof getDictionary>;
@@ -17,7 +15,6 @@ interface NotFoundContentProps {
 export default function NotFoundContent({ dictionary, locale }: NotFoundContentProps) {
   return (
     <>
-      <Header language={locale} dictionary={dictionary} />
       <main className="flex min-h-screen flex-col items-center justify-center px-6 pb-24 pt-32 text-center">
         <span className="select-none text-8xl font-black tracking-tighter text-zinc-300 dark:text-zinc-800 sm:text-9xl">
           404
@@ -35,7 +32,6 @@ export default function NotFoundContent({ dictionary, locale }: NotFoundContentP
           {dictionary.notFound.backHome}
         </Link>
       </main>
-      <Footer language={locale} dictionary={dictionary} />
     </>
   );
 }

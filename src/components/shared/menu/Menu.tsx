@@ -84,7 +84,7 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
                   onMouseEnter={() => setActivePreview(item)}
                   onTouchStart={() => setActivePreview(item)}
                 >
-                  <a
+                  <Link
                     href={item.href}
                     onClick={onClose}
                     className={`links-menu group flex items-baseline gap-4 transition-opacity ${
@@ -95,7 +95,7 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
                     <span className="text-5xl font-semibold tracking-[-0.05em]">
                       {item.label}
                     </span>
-                  </a>
+                  </Link>
 
                   <Preview
                     item={item}
