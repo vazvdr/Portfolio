@@ -33,22 +33,20 @@ export default function CertificatePreview({
         onClick={onClose}
       >
         <div
-          className="relative w-full max-w-3xl overflow-hidden shadow-2xl"
+          className="relative w-full max-w-3xl overflow-hidden border border-zinc-800 shadow-2xl dark:border-lime-400"
           onClick={(event) => event.stopPropagation()}
         >
           <button
             type="button"
             onClick={onClose}
-            className="absolute top-3 right-3 z-10 flex h-9 w-9 
-            cursor-pointer items-center justify-center rounded-full 
-            transition-all duration-300 hover:rotate-90"
+            className="absolute top-3 right-3 z-10 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition-all duration-300 hover:rotate-90"
             aria-label="Fechar certificado"
           >
             <X size={17} strokeWidth={1.5} />
           </button>
 
-          <div className=" grid md:grid-cols-[1.15fr_0.85fr]">
-            <div className="relative aspect-[4/3] overflow-hidden md:aspect-auto md:min-h-[420px]">
+          <div className="grid md:grid-cols-[1.15fr_0.85fr]">
+            <div className="border border-zinc-800 shadow-2xl dark:border-lime-400 relative aspect-[4/3] overflow-hidden md:aspect-auto md:min-h-[420px]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={certificate.image}
@@ -62,16 +60,13 @@ export default function CertificatePreview({
                 <span>{certificate.institution}</span>
                 <span>{certificate.year}</span>
               </div>
-
               <h2 className="text-2xl font-semibold tracking-[-0.04em] md:text-4xl">
                 {certificate.title}
               </h2>
-
               <div className="mt-3 text-[10px] font-medium uppercase tracking-[0.12em] opacity-40">
                 {certificate.period}
                 {certificate.duration && ` • ${certificate.duration}`}
               </div>
-
               <ul className="mt-6 space-y-2.5">
                 {certificate.description.map((item) => (
                   <li

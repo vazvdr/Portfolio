@@ -8,7 +8,6 @@ import punkImage from '@/assets/punk.webp';
 import type { getDictionary, Locale } from '@/lib/i18n';
 import { DropdownLanguage } from '../DropdownLanguage';
 import { Menu } from '../menu/Menu';
-import MusicPlayer from './MusicPlayer';
 import Link from 'next/link';
 
 type Dictionary = ReturnType<typeof getDictionary>;

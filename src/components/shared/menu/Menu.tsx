@@ -1,12 +1,12 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import Link from 'next/link';
 
 import { getPreviews, type PreviewItem } from '@/constants/previews';
 import type { getDictionary } from '@/lib/i18n';
 import Preview from './../Previews';
-import Link from 'next/link';
 
 type Dictionary = ReturnType<typeof getDictionary>;
 
@@ -24,6 +24,12 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
     (item) => item.href !== '/Curriculo-Atualizado.pdf',
   );
 
+  useEffect(() => {
+    if (variant === 'mobile' && open) {
+      setActivePreview(null);
+    }
+  }, [variant, open]);
+
   if (variant === 'desktop') {
     return (
       <nav className="flex items-center gap-1.5 lg:gap-5">
@@ -39,9 +45,8 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
             >
               <Link
                 href={item.href}
-                className={`links-menu text-lg font-semibold transition-colors ${
-                  isActive ? 'text-zinc-400 dark:text-lime-400' : ''
-                }`}
+                className={`links-menu text-lg font-semibold transition-colors ${isActive ? 'text-zinc-400 dark:text-lime-400' : ''
+                  }`}
               >
                 {item.label}
               </Link>
@@ -66,9 +71,8 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
 
   return (
     <div
-      className={`menu-theme fixed inset-0 z-40 flex h-dvh w-full origin-top-right flex-col px-2 pt-2 transition-all duration-500 ${
-        open ? 'visible scale-100 opacity-100' : 'invisible scale-0 opacity-0'
-      }`}
+      className={`menu-theme fixed inset-0 z-40 flex h-dvh w-full origin-top-right flex-col px-2 pt-2 transition-all duration-500 ${open ? 'visible scale-100 opacity-100' : 'invisible scale-0 opacity-0'
+        }`}
     >
       <div className="flex min-h-0 flex-1 flex-col justify-center">
         <nav>
@@ -82,14 +86,14 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
                   key={item.href}
                   className="relative"
                   onMouseEnter={() => setActivePreview(item)}
+                  onMouseLeave={() => setActivePreview(null)}
                   onTouchStart={() => setActivePreview(item)}
                 >
                   <Link
                     href={item.href}
                     onClick={onClose}
-                    className={`links-menu group flex items-baseline gap-4 transition-opacity ${
-                      isActive ? 'text-zinc-400 dark:text-lime-400' : ''
-                    }`}
+                    className={`links-menu group flex items-baseline gap-4 transition-opacity ${isActive ? 'text-zinc-400 dark:text-lime-400' : ''
+                      }`}
                   >
                     <span className="font-medium">0{index + 1}</span>
                     <span className="text-5xl font-semibold tracking-[-0.05em]">
