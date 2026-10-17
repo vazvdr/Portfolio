@@ -6,13 +6,12 @@ import { getDictionary, type Locale } from '@/lib/i18n';
 export default async function EducationPage() {
   const cookieStore = await cookies();
   const locale: Locale = cookieStore.get('locale')?.value === 'EN' ? 'EN' : 'PT';
-  const dictionary = getDictionary(locale);
 
   return (
     <main className="relative min-h-screen min-w-screen overflow-hidden">
+      <ButtonTop/>
       <div className="relative z-10">
         <EducationTimeline />
-        <ButtonTop/>
       </div>
     </main>
   );

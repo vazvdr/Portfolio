@@ -7,11 +7,11 @@ interface FooterProps {
   dictionary: Dictionary;
 }
 
-export function Footer({ language, dictionary }: FooterProps) {
+export function Footer({ }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative z-10 flex min-w-screen justify-center px-3 py-3 border-t border-zinc-200 dark:border-zinc-800">
+    <footer className="relative z-10 flex min-w-screen justify-center px-3 py-3 border-t border-zinc-400 dark:border-zinc-700">
       <div className="pt-3 pb-3 text-center font-medium uppercase tracking-[0.12em]">
         © {currentYear} Vanderson Azevedo
       </div>
