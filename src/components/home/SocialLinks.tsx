@@ -1,10 +1,10 @@
- 'use client';
+'use client';
 
 import { useState } from 'react';
 import { FaGithub, FaInstagram, FaLinkedin } from 'react-icons/fa';
 
-import { getSocialPreviews, type PreviewItem } from '@/constants/previews';
 import Preview from '@/components/shared/Previews';
+import { getSocialPreviews, type PreviewItem } from '@/constants/previews';
 
 export default function SocialLinks() {
   const [activePreview, setActivePreview] = useState<PreviewItem | null>(null);
@@ -33,11 +33,13 @@ export default function SocialLinks() {
             </a>
 
             {item && (
-              <Preview
-                item={item}
-                active={activePreview?.href === item.href}
-                variant="desktop"
-              />
+              <div className="hidden md:block">
+                <Preview
+                  item={item}
+                  active={activePreview?.href === item.href}
+                  variant="desktop"
+                />
+              </div>
             )}
           </div>
         );

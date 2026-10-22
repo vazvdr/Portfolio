@@ -88,7 +88,7 @@ export default function CertificatePreview({
 
   return (
     <div
-      className={`pointer-events-none fixed right-1 top-14 z-30 w-[70%] max-w-md border border-zinc-800 content-background transition-all duration-500 dark:border-lime-400 md:right-6 md:top-28 md:w-full ${
+      className={`pointer-events-none fixed right-1 top-30 z-30 w-[70%] max-w-md border border-zinc-800 content-background transition-all duration-500 dark:border-lime-400 md:right-6 md:top-32 md:w-full ${
         certificate ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
       }`}
     >

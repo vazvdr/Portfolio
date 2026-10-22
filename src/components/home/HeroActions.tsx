@@ -1,9 +1,10 @@
 'use client';
+
 import { useState } from 'react';
 
+import Preview from '@/components/shared/Previews';
 import { getPreviews, type PreviewItem } from '@/constants/previews';
 import type { getDictionary } from '@/lib/i18n';
-import Preview from '@/components/shared/Previews';
 
 interface HeroActionsProps {
   dictionary: ReturnType<typeof getDictionary>;
@@ -29,11 +30,9 @@ export default function HeroActions({ dictionary }: HeroActionsProps) {
           >
             {dictionary.hero.projects}
           </a>
-          <Preview
-            item={projectsItem}
-            active={activePreview?.href === projectsItem.href}
-            variant="desktop"
-          />
+          <div className="hidden md:block">
+            <Preview item={projectsItem} active={activePreview?.href === projectsItem.href} variant="desktop" />
+          </div>
         </div>
       )}
 
@@ -51,11 +50,9 @@ export default function HeroActions({ dictionary }: HeroActionsProps) {
           >
             {dictionary.hero.resume}
           </a>
-          <Preview
-            item={resumeItem}
-            active={activePreview?.href === resumeItem.href}
-            variant="desktop"
-          />
+          <div className="hidden md:block">
+            <Preview item={resumeItem} active={activePreview?.href === resumeItem.href} variant="desktop" />
+          </div>
         </div>
       )}
     </div>
