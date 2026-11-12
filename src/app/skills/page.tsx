@@ -1,5 +1,4 @@
 import { cookies } from 'next/headers';
-
 import SkillsContent from '@/components/skills/SkillsContent';
 import SkillsHeader from '@/components/skills/SkillsHeader';
 import ButtonTop from '@/components/shared/ButtonTop';

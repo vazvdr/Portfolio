@@ -1,10 +1,14 @@
-import { render, screen } from '@testing-library/react';
+
+import { fireEvent, render, screen } from '@testing-library/react';
 import ProjectCard from '@/components/projects/ProjectCard';
 
-jest.mock('@/components/ui/evervault-card', () => ({
+jest.mock('next/image', () => ({
   __esModule: true,
-  EvervaultCard: ({ className }: { className?: string }) => (
-    <div data-testid="evervault-card" className={className} />
+  default: ({
+    fill,
+    ...props
+  }: React.ComponentProps<'img'> & { fill?: boolean }) => (
+    <img {...props} />
   ),
 }));
 
@@ -103,12 +107,16 @@ describe('ProjectCard', () => {
     }
   });
 
-  it('renders the EvervaultCard', () => {
-    render(<ProjectCard project={project} dictionary={dictionary} />);
+  it('does not render the project image before hover', () => {
+    const { container } = render(
+      <ProjectCard project={project} dictionary={dictionary} />,
+    );
 
-    expect(screen.getByTestId('evervault-card')).toBeInTheDocument();
+    expect(
+      container.querySelector('img[src="/project.webp"]'),
+    ).not.toBeInTheDocument();
   });
-
+  
   it('renders the GitHub link when a GitHub URL is available', () => {
     render(<ProjectCard project={project} dictionary={dictionary} />);
 
@@ -121,7 +129,7 @@ describe('ProjectCard', () => {
       'https://github.com/example/project',
     );
     expect(githubLink).toHaveAttribute('target', '_blank');
-    expect(githubLink).toHaveAttribute('rel', 'noreferrer');
+    expect(githubLink).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
   it('renders the documentation link when a documentation URL is available', () => {
@@ -136,7 +144,7 @@ describe('ProjectCard', () => {
       'https://docs.example.com/project',
     );
     expect(documentationLink).toHaveAttribute('target', '_blank');
-    expect(documentationLink).toHaveAttribute('rel', 'noreferrer');
+    expect(documentationLink).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
   it('renders the website link', () => {
@@ -151,7 +159,7 @@ describe('ProjectCard', () => {
       'https://example.com/project',
     );
     expect(websiteLink).toHaveAttribute('target', '_blank');
-    expect(websiteLink).toHaveAttribute('rel', 'noreferrer');
+    expect(websiteLink).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
   it('renders GitHub as a non-link when the project has no GitHub URL', () => {
@@ -168,7 +176,9 @@ describe('ProjectCard', () => {
     const githubText = screen.getByText('GitHub');
 
     expect(githubText.tagName).toBe('SPAN');
-    expect(screen.queryByRole('link', { name: 'GitHub' })).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('link', { name: 'GitHub' }),
+    ).not.toBeInTheDocument();
   });
 
   it('renders documentation as a non-link when the project has no documentation URL', () => {
@@ -201,7 +211,9 @@ describe('ProjectCard', () => {
       />,
     );
 
-    expect(screen.queryByRole('link', { name: 'GitHub' })).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('link', { name: 'GitHub' }),
+    ).not.toBeInTheDocument();
 
     expect(
       screen.getByRole('link', {

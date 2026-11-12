@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-import punkImage from '@/assets/Foto.webp';
+import punkImage from '@/assets/Foto.avif';
 
 export default function AboutImage() {
   return (

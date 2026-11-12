@@ -1,12 +1,39 @@
 import BarbaBrutal from '@/assets/BarbaBrutal.webp';
 import ClassScheduling from '@/assets/ClassScheduling.webp';
-import GamerExplorer from '@/assets/GamerExplorer.webp';
 import GamerStore from '@/assets/GamerStore.webp';
 import GithubAnalyzer from '@/assets/Github-Analyzer.webp';
 import PraiaCheia from '@/assets/PraiaCheia.webp';
 import Weather from '@/assets/Weather.webp';
 
 export const projectAssets = [
+  {
+    image: GamerStore,
+    technologies: [
+      { name: 'Nextjs', icon: '/icons/nextjs.svg' },
+      { name: 'Typescript', icon: '/icons/typescript.svg' },
+      { name: 'Tailwind', icon: '/icons/tailwindcss.svg' },
+      { name: 'Shadcn UI', icon: '/icons/shadcn.svg' },
+      { name: 'Axios', icon: '/icons/axios.svg' },
+      { name: 'TanStack Query', icon: '/icons/tanstack.svg' },
+      { name: 'Node', icon: '/icons/nodejs.svg' },
+      { name: 'Nestjs', icon: '/icons/nestjs.svg' },
+      { name: 'Jest', icon: '/icons/jest.svg' },
+      { name: 'Yarn', icon: '/icons/yarn.svg' },
+      { name: 'Postgresql', icon: '/icons/postgresql.svg' },
+      { name: 'Mongodb', icon: '/icons/mongodb.svg' },
+      { name: 'Redis', icon: '/icons/redis.svg' },
+      { name: 'Rabbitmq', icon: '/icons/rabbitmq.svg' },
+      { name: 'Docker', icon: '/icons/docker.svg' },
+      { name: 'Kubernetes', icon: '/icons/kubernetes.svg' },
+      { name: 'Grafana', icon: '/icons/grafana.svg' },
+      { name: 'Prometheus', icon: '/icons/prometheus.svg' },
+      { name: 'Github Actions', icon: '/icons/githubactions.svg' },
+      { name: 'Google Gemini', icon: '/icons/gemini.svg' },
+    ],
+    github: 'https://github.com/vazvdr/Gamerstore',
+    documentation: '#',
+    website: 'https://gamerstore-shop.vercel.app',
+  },
   {
     image: GithubAnalyzer,
     technologies: [
@@ -71,32 +98,6 @@ export const projectAssets = [
     website: 'https://class-scheduling.vercel.app/',
   },
   {
-    image: GamerStore,
-    technologies: [
-      { name: 'Nextjs', icon: '/icons/nextjs.svg' },
-      { name: 'Tailwind', icon: '/icons/tailwindcss.svg' },
-      { name: 'Node', icon: '/icons/nodejs.svg' },
-      { name: 'Nestjs', icon: '/icons/nestjs.svg' },
-      { name: 'Redis', icon: '/icons/redis.svg' },
-      { name: 'Docker', icon: '/icons/docker.svg' },
-    ],
-    github: '#',
-    documentation: '#',
-    website: 'https://gamerstore-shop.vercel.app',
-  },
-  {
-    image: GamerExplorer,
-    technologies: [
-      { name: 'Angular', icon: '/icons/angular.svg' },
-      { name: 'Primeng', icon: '/icons/primeng.svg' },
-      { name: 'Tailwind CSS', icon: '/icons/tailwindcss.svg' },
-      { name: 'Vercel', icon: '/icons/vercel.webp' },
-    ],
-    github: '#',
-    documentation: '#',
-    website: 'https://gamer-explorer.vercel.app/',
-  },
-  {
     image: BarbaBrutal,
     technologies: [
       { name: 'React', icon: '/icons/react.svg' },
@@ -118,7 +119,7 @@ export const projectAssets = [
       { name: 'CSS', icon: '/icons/css3.svg' },
       { name: 'Javascript', icon: '/icons/javascript.svg' },
     ],
-    github: '#',
+    github: 'https://github.com/vazvdr/Weather-Project',
     documentation: '#',
     website: 'https://vazvdr.github.io/Weather-Project/',
   },

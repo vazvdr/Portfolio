@@ -1,9 +1,7 @@
 'use client';
-
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
-
 import { getPreviews, type PreviewItem } from '@/constants/previews';
 import type { getDictionary } from '@/lib/i18n';
 import Preview from './../Previews';
@@ -45,9 +43,8 @@ export function Menu({ variant, open = false, onClose, dictionary }: MenuProps) 
             >
               <Link
                 href={item.href}
-                className={`links-menu text-lg font-semibold transition-colors ${isActive ? 'text-zinc-400 dark:text-lime-400' : ''
-                  }`}
-              >
+                className={`links-menu text-lg font-semibold transition-colors ${isActive ? 'text-blue-900 dark:text-lime-400' : ''
+                  }`}>
                 {item.label}
               </Link>
 

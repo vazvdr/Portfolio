@@ -7,7 +7,7 @@
 :root {
   --menu-background: #ffffff;
   --menu-foreground: #000000;
-  --link-menu-hover: #b8b8bc;
+  --link-menu-hover: #0000ff;
   --border-links-menu: #3f3f46;
   --border-color-button: #d4d4d8;
   --hero-background: #ffffff;
@@ -19,8 +19,8 @@
   --border-certificate: #3f3f46;
   --work-background: #a1a1aa;
   --skill-card-hover: #3f3f46;
-  --skill-card-border: #e4e4e7;
-  --skill-card-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.84) 100%);
+  --skill-card-border: #343435;
+  --skill-card-border-hover: #ababaf;
   --skill-card-text: #ababaf;
   --skill-card-text-hover: #ffffff;
   --home-action-button-hover-background: #27272a;
@@ -28,8 +28,11 @@
   --button-top-border: #44444a;
   --header-theme-sun: #eab308;
   --header-theme-moon: #2563eb;
-  --project-card-text: #ffffff;
-  --project-card-text-hover: #ffffff;
+  --project-card-border: #343435;
+  --project-card-border-hover: #d2cdcd;
+  --project-card-text: #000000;
+  --project-technologies-border: #71717a;
+  --project-actions-button-hover: #27272a;
   --contact-card-border: #44444a;
 }
 
@@ -48,8 +51,8 @@
   --border-certificate: #a3e635;
   --work-background: #a3e635;
   --skill-card-hover: #a3e635;
-  --skill-card-border: #27272a;
-  --skill-card-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.84) 100%);
+  --skill-card-border: #6f716e;
+  --skill-card-border-hover: #a6ff00;
   --skill-card-text: #ffffff;
   --skill-card-text-hover: #a6ff00;
   --home-action-button-hover-background: #a3e635;
@@ -57,8 +60,11 @@
   --button-top-border: #44444a;
   --header-theme-sun: #eab308;
   --header-theme-moon: #2563eb;
-  --project-card-text: #ffffff;
-  --project-card-text-hover: #ffffff;
+  --project-card-border: #6f716e;
+  --project-card-border-hover: #a6ff00;
+  --project-card-text: #eee9e9;
+  --project-technologies-border: #71717a;
+  --project-actions-button-hover: #84cc16;
   --contact-card-border: #a3e635;
 }
 
@@ -168,7 +174,7 @@
 }
 
 .skills-card {
-  border: 2px solid var(--skill-card-border);
+  border: 8px solid var(--skill-card-border);
   background-color: var(--menu-background);
   color: var(--skill-card-text);
   transition: color 300ms ease, transform 500ms ease;
@@ -194,6 +200,7 @@
 }
 
 .skills-card:hover {
+  border: 8px solid var(--skill-card-border-hover);
   color: var(--skill-card-text-hover);
 }
 
@@ -202,24 +209,39 @@
 }
 
 .skills-card-hover {
+  border: var(--skill-card-border-hover);
   background-color: var(--skill-card-hover);
 }
 
-.evervault-effect {
-  background: var(--evervault-effect);
-}
-
-.evervault-text {
-  color: var(--evervault-text);
-}
-
 .project-card-content {
-  color: var(--project-card-text);
-  transition: color 500ms ease;
+  border: 8px solid var(--project-card-border);
+  transition: color 500ms ease, border-color 500ms ease;
 }
 
-.project-card:hover .project-card-content {
-  color: var(--project-card-text-hover);
+.project-card-content:hover {
+  border-color: var(--project-card-border-hover);
+}
+
+.project-card-content .project-technologies {
+  color: var(--project-card-text);
+  border-color: var(--project-technologies-border);
+  transition: border-color 500ms ease;
+}
+
+.project-card-content:hover .project-technologies {
+  border-color: var(--project-card-border-hover);
+}
+
+.project-card-content .project-actions {
+  border: 1px solid var(--project-card-text);
+  color: var(--project-card-text);
+  transition: box-shadow 300ms ease, transform 300ms ease;
+}
+
+.project-actions:hover {
+  box-shadow: 0 0 12px var(--project-actions-button-hover);
+  border-color: var(--project-card-border-hover);
+  transform: scale(1.01);
 }
 
 .contact-card {

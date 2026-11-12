@@ -21,7 +21,7 @@
     "instagram": "Instagram"
   },
   "about": {
-    "title": "I build scalable systems with low infrastructure costs.",
+    "title": "I build on demand systems with low infrastructure costs.",
     "paragraph1": {
       "text1": "My name is Vanderson, I am a",
       "highlight1": "software architect",
@@ -459,42 +459,36 @@
     "items": [
       {
         "number": "01",
-        "title": "GITHUB ANALYZER",
-        "type": "AI / WEB APPLICATION",
-        "description": "This project allows users to enter a GitHub repository link and use the integrated AI with RAG, LLMs, and Embeddings to ask questions about the repository's architecture and code functionality."
-      },
-      {
-        "number": "02",
-        "title": "PRAIA CHEIA",
-        "type": "MOBILE APPLICATION",
-        "description": "I am the developer responsible for transforming the app owner's idea into a real application that shows beach occupancy, weather, best routes, and allows the user to interact with the application by creating alerts about the beaches covered by the app."
-      },
-      {
-        "number": "03",
-        "title": "Class Scheduling",
-        "type": "FULLSTACK APPLICATION",
-        "description": "Created from absolute scratch, this site allows logged-in users to create and manage their appointments. The system includes a REST API, Swagger documentation, database integration, encryption, unit and integration tests, and email sending functionality."
-      },
-      {
-        "number": "04",
         "title": "GAMERSTORE",
         "type": "FULLSTACK / MICROSERVICES",
         "description": "This site is a true e-commerce with event-oriented microservice architecture, with integration with Stripe API for payment, cart, sign up of users, address and and credit card and show orders and products and IA for suggestion products."
       },
       {
-        "number": "05",
-        "title": "Gamer Explorer",
-        "type": "WEB APPLICATION",
-        "description": "A system developed with Angular that uses the RAWG API to display and search for games, allowing users to save their favorite games and watch trailers on YouTube."
+        "number": "02",
+        "title": "GITHUB ANALYZER",
+        "type": "AI / WEB APPLICATION",
+        "description": "This project allows users to enter a GitHub repository link and use the integrated AI with RAG, LLMs, and Embeddings to ask questions about the repository's architecture and code functionality."
       },
       {
-        "number": "06",
+        "number": "03",
+        "title": "PRAIA CHEIA",
+        "type": "MOBILE APPLICATION",
+        "description": "I am the developer responsible for transforming the app owner's idea into a real application that shows beach occupancy, weather, best routes, and allows the user to interact with the application by creating alerts about the beaches covered by the app."
+      },
+      {
+        "number": "04",
+        "title": "Class Scheduling",
+        "type": "FULLSTACK APPLICATION",
+        "description": "Created from absolute scratch, this site allows logged-in users to create and manage their appointments. The system includes a REST API, Swagger documentation, database integration, encryption, unit and integration tests, and email sending functionality."
+      },
+      {
+        "number": "05",
         "title": "Barbabrutal",
         "type": "WEB APPLICATION",
         "description": "A barbershop scheduling system that allows the user to make and manage their appointments after logging in, this system has REST API, database and encryption."
       },
       {
-        "number": "07",
+        "number": "06",
         "title": "Weather Project",
         "type": "WEB APPLICATION",
         "description": "This project consumes the Open Weather API to display current weather conditions. The site automatically changes to Snow Mode, Cloud Mode, or Summer Mode based on the searched city's temperature."

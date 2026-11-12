@@ -21,7 +21,7 @@
     "instagram": "Instagram"
   },
   "about": {
-    "title": "Construo sistemas escalaveis e com baixo custo de infraestrutura.",
+    "title": "Construo sistemas sob demanda e com baixo custo de infraestrutura.",
     "paragraph1": {
       "text1": "Me chamo Vanderson, sou",
       "highlight1": "arquiteto de software",
@@ -417,42 +417,36 @@
     "items": [
       {
         "number": "01",
-        "title": "GITHUB ANALYZER",
-        "type": "AI / WEB APPLICATION",
-        "description": "Esse projeto permite o usuário colocar o link de um repositorio do github e a IA com RAG, LLM e Embeddings integrada ao projeto permite o usuário fazer perguntas sobre arquitetura e funcionalidades do código do repositório."
-      },
-      {
-        "number": "02",
-        "title": "PRAIA CHEIA",
-        "type": "MOBILE APPLICATION",
-        "description": "Sou o desenvolvedor responsável em transformar a ideia do dono do app em um aplicativo real que mostra a lotação das praias, clima, melhor rota e permite o usuário interagir com o aplicativo criando alertas sobre as praias que o app cobre."
-      },
-      {
-        "number": "03",
-        "title": "Class Scheduling",
-        "type": "FULLSTACK APPLICATION",
-        "description": "Criado do absoluto zero, esse site permite que o usuário logado possa fazer e gerenciar seus agendamentos, esse sistema possui API Rest, documentaçao com Swagger, banco de dados, criptografia, testes unitários e de integração e envio de emails."
-      },
-      {
-        "number": "04",
         "title": "GAMERSTORE",
         "type": "FULLSTACK / MICROSERVICES",
         "description": "Esse site é como um e-commerce real, com arquitetura de microsserviços orientada a eventos, integração com a Stripe para pagamentos, carrinho de compras, cadastro de usuários, endereços, cartões, listagem de pedidos e produtos e IA para sugestão de produtos."
       },
       {
-        "number": "05",
-        "title": "Gamer Explorer",
-        "type": "WEB APPLICATION",
-        "description": "Sistema feito em Angular que consome a RAWG API para exibir e buscar jogos e permite o usuário salvar seus jogos favoritos e ver o trailer no Youtube."
+        "number": "02",
+        "title": "GITHUB ANALYZER",
+        "type": "AI / WEB APPLICATION",
+        "description": "Esse projeto permite o usuário colocar o link de um repositorio do github e a IA com RAG, LLM e Embeddings integrada ao projeto permite o usuário fazer perguntas sobre arquitetura e funcionalidades do código do repositório."
       },
       {
-        "number": "06",
+        "number": "03",
+        "title": "PRAIA CHEIA",
+        "type": "MOBILE APPLICATION",
+        "description": "Sou o desenvolvedor responsável em transformar a ideia do dono do app em um aplicativo real que mostra a lotação das praias, clima, melhor rota e permite o usuário interagir com o aplicativo criando alertas sobre as praias que o app cobre."
+      },
+      {
+        "number": "04",
+        "title": "Class Scheduling",
+        "type": "FULLSTACK APPLICATION",
+        "description": "Criado do absoluto zero, esse site permite que o usuário logado possa fazer e gerenciar seus agendamentos, esse sistema possui API Rest, documentaçao com Swagger, banco de dados, criptografia, testes unitários e de integração e envio de emails."
+      },
+      {
+        "number": "05",
         "title": "Barbabrutal",
         "type": "WEB APPLICATION",
         "description": "Sistema de agendamento de barbearia que permite ao usuário fazer e gerenciar seus agendamentos após efetuar login, esse sistema possui API REST, banco de dados e criptografia."
       },
       {
-        "number": "07",
+        "number": "06",
         "title": "Weather Project",
         "type": "WEB APPLICATION",
         "description": "Este projeto consome a API Open Weather para exibir a condição climática atual. O site muda de tema automaticamente para Snow Mode, Cloud Mode ou Summer Mode com base na temperatura da cidade pesquisada."

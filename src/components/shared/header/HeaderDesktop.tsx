@@ -58,8 +58,7 @@ export function HeaderDesktop({ language, dictionary }: HeaderDesktopProps) {
               type="button"
               onClick={toggleTheme}
               className="header-button header-glass group flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition-all"
-              aria-label="Alternar tema"
-            >
+              aria-label="Alternar tema">
               {!mounted ? (
                 <span className="h-[17px] w-[17px]" />
               ) : theme === 'dark' ? (
