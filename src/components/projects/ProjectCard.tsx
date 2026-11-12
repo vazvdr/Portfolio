@@ -23,7 +23,7 @@ export default function ProjectCard({ project, dictionary }: ProjectCardProps) {
             <h2 className="text-3xl font-semibold leading-none tracking-[-0.04em]">
               {project.title}
             </h2>
-            <p className="project-description mt-6 text-md font-semibold leading-relaxed">
+            <p className="project-description mt-6 text-md font-semibold leading-relaxed hover:scale-110">
               {project.description}
             </p>
           </div>

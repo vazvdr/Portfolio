@@ -1,5 +1,4 @@
 'use client';
-
 interface Certificate {
   id: number;
   year: number;

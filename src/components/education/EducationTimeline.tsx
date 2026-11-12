@@ -8,6 +8,7 @@ import EstacioImage from '@/assets/Estacio.webp';
 import EthicalHackingImage from '@/assets/EthicalHacking.webp';
 import GitHubImage from '@/assets/GitHub.webp';
 import GitLabImage from '@/assets/GitLab.webp';
+import LangchainImage from '@/assets/Langchain.webp';
 import LinuxImage from '@/assets/Linux.webp';
 import NestjsImage from '@/assets/Nestjs.webp';
 import NextjsImage from '@/assets/Nextjs.webp';
@@ -35,6 +36,7 @@ interface Certificate {
 }
 
 const images: StaticImageData[] = [
+  LangchainImage,
   NextjsImage,
   EthicalHackingImage,
   DevOpsImage,
@@ -69,13 +71,10 @@ export default async function EducationTimeline() {
       <div className="mx-auto w-full max-w-7xl">
         <HyperdriveHero />
         <div className="relative mb-24 overflow-hidden">
-          
-
           <div className="content-background relative z-10 max-w-3xl">
             <span className="mb-6 block font-medium uppercase tracking-[0.2em]">
               02 — {dictionary.education.label}
             </span>
-
             <h1 className="text-5xl font-semibold leading-[0.95] tracking-[-0.06em] md:text-7xl lg:text-8xl">
               {dictionary.education.title.line1}
               <br />
@@ -87,7 +86,6 @@ export default async function EducationTimeline() {
             </h1>
           </div>
         </div>
-
         <EducationInteractive
           certificates={certificates.map((certificate) => ({
             ...certificate,
