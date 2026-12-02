@@ -25,6 +25,8 @@ export const worksStacks = [
     { name: 'React Native', icon: '/icons/reactnative.svg' },
     { name: 'Next.js', icon: '/icons/nextjs.svg' },
     { name: 'Axios', icon: '/icons/axios.svg' },
+    { name: 'TanStack Query', icon: '/icons/tanstack.svg' },
+    { name: 'Zustend', icon: '/icons/zustand.svg' },
     { name: 'Angular', icon: '/icons/angular.svg' },
     { name: 'PrimeNG', icon: '/icons/primeng.svg' },
     { name: 'Angular Material', icon: '/icons/angularmaterial.svg' },

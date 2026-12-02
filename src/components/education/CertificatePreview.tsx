@@ -24,7 +24,6 @@ export default function CertificatePreview({
   onClose,
 }: CertificatePreviewProps) {
   if (!certificate) return null;
-
   if (dialog) {
     return (
       <div

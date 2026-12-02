@@ -19,8 +19,8 @@
   --border-certificate: #3f3f46;
   --work-background: #a1a1aa;
   --skill-card-hover: #3f3f46;
-  --skill-card-border: #343435;
-  --skill-card-border-hover: #ababaf;
+  --skill-card-border: #a3a3a6;
+  --skill-card-border-hover: #2328ce;
   --skill-card-text: #ababaf;
   --skill-card-text-hover: #ffffff;
   --home-action-button-hover-background: #27272a;
@@ -28,9 +28,11 @@
   --button-top-border: #44444a;
   --header-theme-sun: #eab308;
   --header-theme-moon: #2563eb;
-  --project-card-border: #343435;
-  --project-card-border-hover: #d2cdcd;
+  --project-card-border: #a3a3a6;
+  --project-card-border-hover: #000000;
   --project-card-text: #000000;
+  --project-card-text-description: #918f8f;
+  --project-card-text-description-hover: #413b3b;
   --project-technologies-border: #71717a;
   --project-actions-button-hover: #27272a;
   --contact-card-border: #44444a;
@@ -51,7 +53,7 @@
   --border-certificate: #a3e635;
   --work-background: #a3e635;
   --skill-card-hover: #a3e635;
-  --skill-card-border: #6f716e;
+  --skill-card-border: #2c2d2b;
   --skill-card-border-hover: #a6ff00;
   --skill-card-text: #ffffff;
   --skill-card-text-hover: #a6ff00;
@@ -63,6 +65,8 @@
   --project-card-border: #6f716e;
   --project-card-border-hover: #a6ff00;
   --project-card-text: #eee9e9;
+  --project-card-text-description: #656864;
+  --project-card-text-description-hover: #ffffff;
   --project-technologies-border: #71717a;
   --project-actions-button-hover: #84cc16;
   --contact-card-border: #a3e635;
@@ -215,11 +219,31 @@
 
 .project-card-content {
   border: 8px solid var(--project-card-border);
-  transition: color 500ms ease, border-color 500ms ease;
+  box-shadow: 0 0 12px var(--project-card-border);
+  transition: color 500ms ease, border-color 500ms ease, box-shadow 300ms ease;
 }
 
 .project-card-content:hover {
   border-color: var(--project-card-border-hover);
+}
+
+.project-card-content .project-card-header,
+.project-card-content .project-card-main,
+.project-card-content .project-card-footer {
+  transition: transform 500ms ease;
+}
+
+.project-card-content:hover .project-card-header {
+  color: var(--project-card-border-hover);
+  transform: translateY(20px);
+}
+
+.project-card-content:hover .project-card-main {
+  transform: translateY(10px);
+}
+
+.project-card-content:hover .project-card-footer {
+  transform: translateY(-10px);
 }
 
 .project-card-content .project-technologies {
@@ -232,13 +256,13 @@
   border-color: var(--project-card-border-hover);
 }
 
-.project-card-content .project-actions {
+.project-card-content .project-card-footer a {
   border: 1px solid var(--project-card-text);
   color: var(--project-card-text);
-  transition: box-shadow 300ms ease, transform 300ms ease;
+  transition: box-shadow 300ms ease, transform 300ms ease, border-color 300ms ease;
 }
 
-.project-actions:hover {
+.project-card-content .project-card-footer a:hover {
   box-shadow: 0 0 12px var(--project-actions-button-hover);
   border-color: var(--project-card-border-hover);
   transform: scale(1.01);

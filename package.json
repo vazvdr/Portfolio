@@ -47,5 +47,6 @@
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^5"
-  }
+  },
+  "packageManager": "yarn@4.12.0"
 }
