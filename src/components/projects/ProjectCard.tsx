@@ -11,8 +11,7 @@ export default function ProjectCard({ project, dictionary }: ProjectCardProps) {
       <article className="project-card-content content-background group relative flex h-full min-h-[420px] flex-col overflow-hidden rounded-2xl transition-all duration-300">
         <div className="pointer-events-none absolute inset-0 z-[1] transition-colors duration-700" />
         <div className="pointer-events-none relative z-10 flex h-full min-h-[420px] flex-col p-6 md:p-7">
-          <div className="project-card-header flex items-start justify-between">
-            <span className="text-sm font-semibold opacity-50 transition-opacity duration-300 group-hover:opacity-100">{project.number}</span>
+          <div className="project-card-header flex items-start justify-end">
             <span className="max-w-[55%] text-right text-[10px] font-semibold uppercase tracking-[0.15em] opacity-50 transition-opacity duration-300 group-hover:opacity-100">{project.type}</span>
           </div>
           <div className="project-card-main mt-6">
@@ -22,7 +21,6 @@ export default function ProjectCard({ project, dictionary }: ProjectCardProps) {
             <div className="flex flex-wrap gap-2">
               {project.technologies.map((technology: any) => (
                 <div key={technology.name} title={technology.name} className="project-technologies pointer-events-auto flex items-center gap-2 rounded-full border px-3 py-2 font-semibold transition-all duration-300">
-                  <Image src={technology.icon} alt="" aria-hidden="true" width={16} height={16} sizes="16px" className="h-4 w-4 object-contain transition-transform duration-300 group-hover:scale-110" />
                   <span>{technology.name}</span>
                 </div>
               ))}

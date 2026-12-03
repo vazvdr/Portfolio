@@ -1,11 +1,15 @@
 export const worksStacks = [
   [
     { name: 'React', icon: '/icons/react.svg' },
+    { name: 'Nextjs', icon: '/icons/nextjs.svg' },
     { name: 'Firebase', icon: '/icons/firebase.svg' },
     { name: 'Tailwind CSS', icon: '/icons/tailwindcss.svg' },
     { name: 'React Native', icon: '/icons/reactnative.svg' },
+    { name: 'Expo', icon: '/icons/expo.svg' },
+    { name: 'Nodejs', icon: '/icons/nodejs.svg' },
     { name: 'NestJS', icon: '/icons/nestjs.svg' },
     { name: 'Jest', icon: '/icons/jest.svg' },
+    { name: 'Hoppscotch', icon: '/icons/hoppscotch.svg' },
     { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
     { name: 'Redis', icon: '/icons/redis.svg' },
     { name: 'RabbitMQ', icon: '/icons/rabbitmq.svg' },
@@ -14,6 +18,7 @@ export const worksStacks = [
     { name: 'Grafana', icon: '/icons/grafana.svg' },
     { name: 'Prometheus', icon: '/icons/prometheus.svg' },
     { name: 'K6', icon: '/icons/k6.svg' },
+    { name: 'Github Actions', icon: '/icons/githubactions.svg' },
     { name: 'AWS', icon: '/icons/aws.svg' },
   ],
   [
@@ -23,6 +28,7 @@ export const worksStacks = [
     { name: 'TypeScript', icon: '/icons/typescript.svg' },
     { name: 'React', icon: '/icons/react.svg' },
     { name: 'React Native', icon: '/icons/reactnative.svg' },
+    { name: 'Expo', icon: '/icons/expo.svg' },
     { name: 'Next.js', icon: '/icons/nextjs.svg' },
     { name: 'Axios', icon: '/icons/axios.svg' },
     { name: 'TanStack Query', icon: '/icons/tanstack.svg' },

@@ -500,12 +500,6 @@
         "title": "Barbabrutal",
         "type": "WEB APPLICATION",
         "description": "A barbershop scheduling system that allows the user to make and manage their appointments after logging in, this system has REST API, database and encryption."
-      },
-      {
-        "number": "06",
-        "title": "Weather Project",
-        "type": "WEB APPLICATION",
-        "description": "This project consumes the Open Weather API to display current weather conditions. The site automatically changes to Snow Mode, Cloud Mode, or Summer Mode based on the searched city's temperature."
       }
     ]
   },

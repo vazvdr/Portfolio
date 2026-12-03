@@ -458,12 +458,6 @@
         "title": "Barbabrutal",
         "type": "WEB APPLICATION",
         "description": "Sistema de agendamento de barbearia que permite ao usuário fazer e gerenciar seus agendamentos após efetuar login, esse sistema possui API REST, banco de dados e criptografia."
-      },
-      {
-        "number": "06",
-        "title": "Weather Project",
-        "type": "WEB APPLICATION",
-        "description": "Este projeto consome a API Open Weather para exibir a condição climática atual. O site muda de tema automaticamente para Snow Mode, Cloud Mode ou Summer Mode com base na temperatura da cidade pesquisada."
       }
     ]
   },

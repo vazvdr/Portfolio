@@ -1,3 +1,4 @@
+
 import { cookies } from 'next/headers';
 
 import ProjectsGrid from '@/components/projects/ProjectsGrid';
@@ -11,12 +12,23 @@ export default async function ProjectPage() {
   const cookieStore = await cookies();
   const locale: Locale =
     cookieStore.get('locale')?.value === 'EN' ? 'EN' : 'PT';
+
   const dictionary = getDictionary(locale);
 
-  const projects = dictionary.projects.items.map((project, index) => ({
-    ...project,
-    ...projectAssets[index],
-  }));
+  const projects = projectAssets.map((asset) => {
+    const project = dictionary.projects.items.find(
+      (item) => item.title === asset.title,
+    );
+
+    if (!project) {
+      throw new Error(`Project translation not found: ${asset.title}`);
+    }
+
+    return {
+      ...project,
+      ...asset,
+    };
+  });
 
   return (
     <main className="relative min-h-screen min-w-screen overflow-hidden">

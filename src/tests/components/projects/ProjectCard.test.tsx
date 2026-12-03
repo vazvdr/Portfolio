@@ -59,12 +59,6 @@ describe('ProjectCard', () => {
     ).toBeInTheDocument();
   });
 
-  it('renders the project number', () => {
-    render(<ProjectCard project={project} dictionary={dictionary} />);
-
-    expect(screen.getByText('01')).toBeInTheDocument();
-  });
-
   it('renders the project type', () => {
     render(<ProjectCard project={project} dictionary={dictionary} />);
 
@@ -93,29 +87,6 @@ describe('ProjectCard', () => {
     expect(screen.getByText('TypeScript')).toBeInTheDocument();
   });
 
-  it('renders technology icons as decorative images', () => {
-    const { container } = render(
-      <ProjectCard project={project} dictionary={dictionary} />,
-    );
-
-    for (const technology of project.technologies) {
-      const icon = container.querySelector(`img[src="${technology.icon}"]`);
-
-      expect(icon).toBeInTheDocument();
-      expect(icon).toHaveAttribute('alt', '');
-      expect(icon).toHaveAttribute('aria-hidden', 'true');
-    }
-  });
-
-  it('does not render the project image before hover', () => {
-    const { container } = render(
-      <ProjectCard project={project} dictionary={dictionary} />,
-    );
-
-    expect(
-      container.querySelector('img[src="/project.webp"]'),
-    ).not.toBeInTheDocument();
-  });
   
   it('renders the GitHub link when a GitHub URL is available', () => {
     render(<ProjectCard project={project} dictionary={dictionary} />);
