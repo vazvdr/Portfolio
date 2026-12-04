@@ -1,5 +1,3 @@
-import Image from 'next/image';
-
 interface ProjectCardProps {
   project: any;
   dictionary: any;
@@ -21,12 +19,14 @@ export default function ProjectCard({ project, dictionary }: ProjectCardProps) {
             <div className="flex flex-wrap gap-2">
               {project.technologies.map((technology: any) => (
                 <div key={technology.name} title={technology.name} className="project-technologies pointer-events-auto flex items-center gap-2 rounded-full border px-3 py-2 font-semibold transition-all duration-300">
+                  {technology.icon && (
+                    <img src={technology.icon} alt="" width="16" height="16" loading="lazy" decoding="async" className="h-4 w-4 shrink-0 object-contain" />
+                  )}
                   <span>{technology.name}</span>
                 </div>
               ))}
             </div>
           </div>
-
           <div className="project-card-footer pointer-events-auto mt-auto flex flex-wrap gap-2 pt-8">
             {project.github !== '#' ? (
               <a href={project.github} target="_blank" rel="noopener noreferrer" className="rounded-full px-4 py-2 font-semibold transition-all duration-300">{dictionary.projects.actions.github}</a>
