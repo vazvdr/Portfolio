@@ -29,10 +29,10 @@
   --header-theme-sun: #eab308;
   --header-theme-moon: #2563eb;
   --project-card-border: #a3a3a6;
-  --project-card-border-hover: #000000;
+  --project-card-border-hover: #5d5d5d;
   --project-card-text: #000000;
-  --project-card-text-description: #918f8f;
-  --project-card-text-description-hover: #413b3b;
+  --project-card-text-description: #000000;
+  --project-card-text-description-hover: #000000;
   --project-technologies-border: #71717a;
   --project-actions-button-hover: #27272a;
   --contact-card-border: #44444a;
@@ -65,7 +65,7 @@
   --project-card-border: #6f716e;
   --project-card-border-hover: #a6ff00;
   --project-card-text: #eee9e9;
-  --project-card-text-description: #656864;
+  --project-card-text-description: #ffffff;
   --project-card-text-description-hover: #ffffff;
   --project-technologies-border: #71717a;
   --project-actions-button-hover: #84cc16;
@@ -231,10 +231,15 @@
 .project-card-content .project-card-main,
 .project-card-content .project-card-footer {
   transition: transform 500ms ease;
+  color: var(--project-card-text);
+}
+
+.project-card-content .project-description {
+  color: var(--project-card-text-description);
 }
 
 .project-card-content:hover .project-card-header {
-  color: var(--project-card-border-hover);
+  color: var(--project-card-text);
   transform: translateY(20px);
 }
 
@@ -256,13 +261,15 @@
   border-color: var(--project-card-border-hover);
 }
 
-.project-card-content .project-card-footer a {
+.project-card-content .project-card-footer a,
+.project-card-content .project-card-footer button {
   border: 1px solid var(--project-card-text);
   color: var(--project-card-text);
   transition: box-shadow 300ms ease, transform 300ms ease, border-color 300ms ease;
 }
 
-.project-card-content .project-card-footer a:hover {
+.project-card-content .project-card-footer a:hover,
+.project-card-content .project-card-footer button:hover {
   box-shadow: 0 0 12px var(--project-actions-button-hover);
   border-color: var(--project-card-border-hover);
   transform: scale(1.01);

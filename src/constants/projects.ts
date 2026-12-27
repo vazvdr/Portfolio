@@ -117,7 +117,7 @@ export const projectAssets = [
       { name: 'NestJS', icon: '/icons/nestjs.svg' },
       { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
     ],
-    github: '#',
+    github: 'https://github.com/vazvdr/Barbabrutal',
     documentation: '#',
     website: 'https://barbabrutal.vercel.app/',
   }

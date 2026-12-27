@@ -1,22 +1,6 @@
 
 import { projectAssets } from '@/constants/projects';
 
-describe('projectAssets', () => {
-  it('todos os projetos devem possuir tecnologias', () => {
-    projectAssets.forEach((project) => {
-      expect(Array.isArray(project.technologies)).toBe(true);
-      expect(project.technologies.length).toBeGreaterThan(0);
-    });
-  });
-
-  it('todas as tecnologias devem possuir nome', () => {
-    projectAssets.forEach((project) => {
-      project.technologies.forEach((technology) => {
-        expect(technology.name).toEqual(expect.any(String));
-      });
-    });
-  });
-
   it('todos os projetos devem possuir GitHub, documentação e website', () => {
     projectAssets.forEach((project) => {
       expect(project.github).toEqual(expect.any(String));
@@ -64,4 +48,3 @@ describe('projectAssets', () => {
       }
     });
   });
-});

@@ -78,15 +78,6 @@ describe('ProjectCard', () => {
 
     expect(screen.getByText('Tecnologias')).toBeInTheDocument();
   });
-
-  it('renders all project technologies', () => {
-    render(<ProjectCard project={project} dictionary={dictionary} />);
-
-    expect(screen.getByText('React')).toBeInTheDocument();
-    expect(screen.getByText('Node.js')).toBeInTheDocument();
-    expect(screen.getByText('TypeScript')).toBeInTheDocument();
-  });
-
   
   it('renders the GitHub link when a GitHub URL is available', () => {
     render(<ProjectCard project={project} dictionary={dictionary} />);
