@@ -59,7 +59,6 @@ export const worksStacks = [
     { name: 'Spring', icon: '/icons/spring.svg' },
     { name: 'JUnit', icon: '/icons/junit.svg' },
     { name: 'Maven', icon: '/icons/maven.svg' },
-    { name: 'Go', icon: '/icons/golang.svg' },
     { name: 'MongoDB', icon: '/icons/mongodb.svg' },
     { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
     { name: 'MySQL', icon: '/icons/mysql.svg' },
@@ -88,7 +87,6 @@ export const worksStacks = [
     { name: 'Gemini', icon: '/icons/gemini.svg' },
     { name: 'Claude', icon: '/icons/claude.svg' },
     { name: 'Claude Code', icon: '/icons/claudecode.svg' },
-    { name: 'n8n', icon: '/icons/n8n.svg' },
   ],
   [
     { name: 'HTML5', icon: '/icons/html5.svg' },
